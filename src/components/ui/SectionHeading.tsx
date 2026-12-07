@@ -5,6 +5,8 @@ export interface SectionHeadingProps {
   title: string;
   subtitle?: string;
   align?: "left" | "center";
+  as?: "h1" | "h2";
+  titleClassName?: string;
   className?: string;
 }
 
@@ -13,6 +15,8 @@ export function SectionHeading({
   title,
   subtitle,
   align = "left",
+  as: HeadingTag = "h2",
+  titleClassName,
   className,
 }: SectionHeadingProps) {
   const isCentered = align === "center";
@@ -42,9 +46,14 @@ export function SectionHeading({
         </div>
       ) : null}
 
-      <h2 className="font-serif text-[32px] leading-[1.14] font-normal tracking-[-0.01em] text-text-primary sm:text-[40px] lg:text-[46px]">
+      <HeadingTag
+        className={cn(
+          "font-serif text-[32px] leading-[1.14] font-normal tracking-[-0.01em] text-text-primary sm:text-[40px] lg:text-[46px]",
+          titleClassName
+        )}
+      >
         {title}
-      </h2>
+      </HeadingTag>
 
       {subtitle ? (
         <p
