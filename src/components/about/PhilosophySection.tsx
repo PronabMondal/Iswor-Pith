@@ -22,11 +22,11 @@ export function PhilosophySection({
   return (
     <section
       id={id}
-      className="border-t border-border-subtle bg-bg-secondary py-16 sm:py-24 lg:py-28"
+      className="border-t border-border-subtle bg-bg-secondary py-20 sm:py-24 lg:py-32"
     >
       <Container>
         <Reveal>
-          <div className="mx-auto max-w-3xl space-y-8 text-center sm:space-y-10">
+          <div className="mx-auto max-w-3xl space-y-10 text-center sm:space-y-12">
             <div className="space-y-4">
               <SectionHeading eyebrow={eyebrow} title={title} align="center" />
               <p className="font-serif text-[22px] leading-snug font-normal text-text-primary/85 sm:text-[26px] lg:text-[28px]">
@@ -47,15 +47,15 @@ export function PhilosophySection({
               {paragraphs.map((paragraph, index) => (
                 <p
                   key={index}
-                  className="mx-auto max-w-2xl text-[15px] leading-[1.78] text-text-secondary sm:text-base lg:text-[17px]"
+                  className="mx-auto max-w-2xl text-[15px] leading-[1.82] text-text-secondary sm:text-base lg:text-[17px]"
                 >
                   {paragraph}
                 </p>
               ))}
             </div>
 
-            <blockquote className="border border-border-subtle border-t-2 border-t-accent bg-surface-white/85 px-6 py-7 sm:px-10 sm:py-9">
-              <p className="font-serif italic text-[21px] leading-relaxed text-text-primary sm:text-[25px] lg:text-[27px]">
+            <blockquote className="border-y border-border-subtle py-8 sm:py-10">
+              <p className="font-serif italic text-[24px] leading-relaxed text-text-primary sm:text-[30px] lg:text-[34px]">
                 &ldquo;{closingQuote}&rdquo;
               </p>
             </blockquote>

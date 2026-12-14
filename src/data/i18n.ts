@@ -1,0 +1,46 @@
+import type { Locale } from "@/context/LanguageContext";
+import { ABOUT_PAGE_CONTENT } from "@/data/aboutContent";
+import type { LocalizedBundle } from "@/data/i18nTypes";
+import { BN_TRANSLATIONS } from "@/data/locales/bn";
+import { HI_TRANSLATIONS } from "@/data/locales/hi";
+import { DONATE_NAV_ITEM, PRIMARY_NAV_ITEMS } from "@/data/navigation";
+import { HOME_SECTIONS, SITE_METADATA } from "@/data/siteContent";
+
+const EN_TRANSLATIONS: LocalizedBundle = {
+  chrome: {
+    siteName: SITE_METADATA.name,
+    primaryNavAria: "Primary navigation",
+    mobileNavAria: "Mobile navigation",
+    footerNavAria: "Footer navigation",
+    menuLabel: "Menu",
+    closeLabel: "Close",
+    openMenuAria: "Open navigation menu",
+    closeMenuAria: "Close navigation menu",
+    languageLabel: "Select language",
+  },
+  primaryNav: PRIMARY_NAV_ITEMS,
+  donateNav: DONATE_NAV_ITEM,
+  home: HOME_SECTIONS,
+  about: ABOUT_PAGE_CONTENT,
+  subpages: {
+    activitiesTitle: "Activities",
+    eventsTitle: "Events",
+    mediaDarshanTitle: "Media & Darshan",
+    donateTitle: "Donate",
+    contactTitle: "Contact",
+    notFoundTitle: "Page Not Found",
+    notFoundMessage: "The page you are looking for could not be found.",
+    notFoundCta: "Back to Home",
+    loadingText: "Loading...",
+  },
+};
+
+export const TRANSLATIONS_BY_LOCALE: Record<Locale, LocalizedBundle> = {
+  en: EN_TRANSLATIONS,
+  bn: BN_TRANSLATIONS,
+  hi: HI_TRANSLATIONS,
+};
+
+export function getLocalizedBundle(locale: Locale): LocalizedBundle {
+  return TRANSLATIONS_BY_LOCALE[locale];
+}

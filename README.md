@@ -1,8 +1,8 @@
-# ISWR Foundation — Website Design & Development Guide
+# ISWOR Foundation — Website Design & Development Guide
 
 ## 1. Project Overview
 
-ISWR Foundation is a spiritual and charitable foundation website being developed using Next.js, TypeScript and Tailwind CSS.
+ISWOR Foundation is a spiritual and charitable foundation website being developed using Next.js, TypeScript and Tailwind CSS.
 
 The website will be a premium, modern, visually rich and responsive static website.
 
@@ -74,7 +74,7 @@ The design should achieve a premium appearance through typography, composition, 
 
 The primary colour direction is white and yellow.
 
-The following values are the initial design tokens and may be refined after reviewing the official ISWR Foundation logo.
+The following values are the initial design tokens and may be refined after reviewing the official ISWOR Foundation logo.
 
 | Token | Hex | Usage |
 |---|---|---|
@@ -214,7 +214,7 @@ Do not invent organisational claims, activities, history or achievements.
 
 Preferred image direction:
 
-- Actual ISWR Foundation temple or spiritual centre, if available.
+- Actual ISWOR Foundation temple or spiritual centre, if available.
 - Approved architectural photographs.
 - High-quality architectural imagery.
 - An approved custom architectural illustration.
@@ -656,7 +656,7 @@ Do not rely solely on colour to communicate important information.
 
 ## 15. Content and Asset Guidelines
 
-All website content must be based on actual ISWR Foundation information.
+All website content must be based on actual ISWOR Foundation information.
 
 Do not invent:
 

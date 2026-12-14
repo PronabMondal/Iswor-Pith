@@ -10,8 +10,10 @@
   --color-border-subtle: #e8e1d5;
   --color-surface-white: #ffffff;
 
-  --font-serif: var(--font-cormorant), Georgia, serif;
-  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), var(--font-noto-serif-bengali),
+    var(--font-noto-serif-devanagari), Georgia, serif;
+  --font-sans: var(--font-dm-sans), var(--font-noto-sans-bengali),
+    var(--font-noto-sans-devanagari), system-ui, sans-serif;
 }
 
 @keyframes fade-up {

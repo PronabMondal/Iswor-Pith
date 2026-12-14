@@ -156,17 +156,17 @@ function resolveSiteUrl(): string {
 }
 
 export const SITE_METADATA: SiteMetadata = {
-  name: "ISWR Foundation",
+  name: "ISWOR Foundation",
   shortName: "ISWR",
-  description: "ISWR Foundation",
+  description:
+    "ISWOR Foundation — Inner Spirituality and Wisdom Organisation uniting Advaita Realisation, Gaudiya Bhakti, inner transformation, and humanitarian service.",
   url: resolveSiteUrl(),
 };
 
 /**
- * Temporary architectural hero image configuration.
+ * Temporary architectural hero image configuration (used on About Us banner).
  * Original source: https://images.unsplash.com/photo-1616606484004-5ef3cc46e39d
  * Subject: Vittala Temple Stone Chariot and pillared mandapa, Hampi, Karnataka, India (Unsplash).
- * To replace: swap the file in public/images/banners/ and update `HERO_IMAGE` below.
  */
 export const HERO_IMAGE: HeroImageConfig = {
   src: "/images/banners/hero-temple-placeholder.jpg",
@@ -177,108 +177,110 @@ export const HERO_IMAGE: HeroImageConfig = {
     "Unsplash architectural reference (https://images.unsplash.com/photo-1616606484004-5ef3cc46e39d)",
 };
 
+export const LANDING_HERO_IMAGE: HeroImageConfig = {
+  src: "/images/banners/hero-banner.jpg",
+  alt: "Maa Kali sacred deity adorned with red hibiscus garlands and gold ornaments beside carved temple pillars",
+  width: 1500,
+  height: 600,
+};
+
 export const HOME_SECTIONS: HomeSectionsContent = {
-  // Approved hero section content
   hero: {
     id: "hero",
-    label: "A FOUNDATION ROOTED IN SERVICE",
-    title: "A place of faith, service and devotion.",
+    label: "INNER SPIRITUALITY & WISDOM ORGANISATION",
+    title: "A New Spiritual Civilization Begins Within.",
     description:
-      "Discover the foundation, its spiritual heritage and its commitment to service.",
-    ctaLabel: "Discover ISWR",
+      "A vision rooted in inner spirituality, universal wisdom, devotion, and the transformation of human consciousness.",
+    ctaLabel: "Explore Our Vision",
     ctaHref: "/about-us",
-    image: HERO_IMAGE,
+    image: LANDING_HERO_IMAGE,
   },
 
-  // PLACEHOLDER CONTENT: Replace with approved ISWR Foundation introduction copy.
   intro: {
     id: "introduction",
-    eyebrow: "ISWR Foundation",
-    title: "A quiet sanctuary dedicated to spiritual life and service.",
+    eyebrow: "THE SOUL OF ISWOR",
+    title: "In an Age of Inner Noise, Rediscover Inner Order.",
     description:
-      "Placeholder introduction copy — replace this paragraph with confirmed ISWR Foundation introductory text describing the foundation's purpose and guiding spirit.",
-    ctaLabel: "About the foundation",
+      "Every great movement rises as an answer to a human ache. ISWOR addresses the widening gap between outer progress and inner awakening — guiding individuals to return to the soul, reclaim hidden wisdom, and rebuild life in harmony with Dharma, Karma, and Cosmic Design.",
+    ctaLabel: "Discover ISWR",
     ctaHref: "/about-us",
   },
 
-  // PLACEHOLDER CONTENT: Replace titles, descriptions, and images once ISWR Foundation focus areas are confirmed.
   workAreas: {
     id: "areas-of-work",
-    eyebrow: "Areas of Focus",
-    title: "Pillars of our work",
+    eyebrow: "FOUNDATIONAL PILLARS",
+    title: "Where Silence, Love, and Wisdom Meet",
     subtitle:
-      "Placeholder overview — update these three focus areas with confirmed ISWR Foundation initiatives.",
+      "Silence + Love + Wisdom = Liberation — bringing together Advaita Realisation, Gaudiya Bhakti, and practical Dharma in everyday life.",
     items: [
       {
         id: "area-1",
-        title: "Focus Area I",
+        title: "Advaita Realisation",
         description:
-          "Placeholder description for the first confirmed area of work at ISWR Foundation.",
-        href: "/activities",
-        linkLabel: "Learn more",
+          "Ekam Eva Advitiyam Brahma — awakening to the One indivisible Consciousness beyond fear, division, and sectarian boundaries.",
+        href: "/about-us#our-philosophy",
+        linkLabel: "Explore philosophy",
         placeholderNote: "Image placeholder — public/images/activities/",
       },
       {
         id: "area-2",
-        title: "Focus Area II",
+        title: "Gaudiya Bhakti",
         description:
-          "Placeholder description for the second confirmed area of work at ISWR Foundation.",
-        href: "/activities",
-        linkLabel: "Learn more",
+          "Prema Paramam — love as the supreme path, transforming ritual into a living relationship of devotion, humility, and presence.",
+        href: "/about-us#our-philosophy",
+        linkLabel: "Explore devotion",
         placeholderNote: "Image placeholder — public/images/activities/",
       },
       {
         id: "area-3",
-        title: "Focus Area III",
+        title: "Practical Spirituality & Seva",
         description:
-          "Placeholder description for the third confirmed area of work at ISWR Foundation.",
+          "Ancient wisdom actively lived across work, family, and society through inner discipline, conscious living, and compassionate service.",
         href: "/activities",
-        linkLabel: "Learn more",
+        linkLabel: "Explore activities",
         placeholderNote: "Image placeholder — public/images/activities/",
       },
     ],
   },
 
-  // PLACEHOLDER CONTENT: Replace with approved ISWR Foundation story and photography.
   about: {
     id: "about",
-    eyebrow: "Our Heritage",
-    title: "Grounded in tradition, open to all.",
+    eyebrow: "OUR CONFLUENCE",
+    title: "Where Advaita's quiet infinity meets Bhakti's intimate divinity.",
     paragraphs: [
-      "Placeholder editorial copy — replace with verified background on the origins, values, and spiritual lineage of ISWR Foundation.",
-      "Placeholder supporting note — add confirmed details on the foundation's community presence and guiding ethos when available.",
+      "Inspired by the universal message of Sri Ramakrishna Paramahansa — 'As many faiths, so many paths, yet Truth is One' — ISWOR seeks to make timeless spirituality relevant to modern life.",
+      "Inner Spirituality is the new Dharma. Wisdom is the new Tapasya. Rather than confining Dharma to ritual alone, ISWOR cultivates clarity of mind, tenderness of heart, and responsibility in action.",
     ],
-    ctaLabel: "Read our story",
+    ctaLabel: "About ISWOR Foundation",
     ctaHref: "/about-us",
     placeholderNote: "Image placeholder — About feature photograph",
   },
 
-  // PLACEHOLDER CONTENT: Replace with confirmed ISWR Foundation activities and images.
   activities: {
     id: "activities",
-    eyebrow: "Activities",
-    title: "Ongoing initiatives and observances",
+    eyebrow: "THE ISWOR MASTERPLAN",
+    title: "Proposed initiatives for a living movement",
     subtitle:
-      "Placeholder subtitle — replace with confirmed ISWR Foundation activity summaries.",
-    ctaLabel: "View all activities",
+      "Long-term vision initiatives envisioned to carry silence, wisdom, and humanitarian service into enduring form.",
+    ctaLabel: "View all initiatives",
     ctaHref: "/activities",
     items: [
       {
         id: "activity-1",
-        title: "Activity Placeholder I",
+        title: "ISWOR Ashram & Wisdom University (Proposed)",
         description:
-          "Placeholder summary to be replaced with confirmed details of this foundation activity.",
+          "Envisioned for 2026–2028 as a living university of silence, wisdom, and devotion, complemented by an online spiritual learning platform.",
         href: "/activities",
-        linkLabel: "Explore activity",
+        linkLabel: "Explore initiative",
         placeholderNote: "Image placeholder — public/images/activities/",
       },
       {
         id: "activity-2",
-        title: "Activity Placeholder II",
+        title: "ISWOR Seva Mandal & Global Satsang (Proposed)",
         description:
-          "Placeholder summary to be replaced with confirmed details of this foundation activity.",
+          "Envisioned as the foundation's humanitarian wing for community upliftment, paired with a future Global Satsang Network rooted in Silence + Love + Wisdom.",
         href: "/activities",
-        linkLabel: "Explore activity",
+        linkLabel: "Explore initiative",
         placeholderNote: "Image placeholder — public/images/activities/",
       },
     ],
@@ -288,58 +290,56 @@ export const HOME_SECTIONS: HomeSectionsContent = {
   // Set `hideWhenEmpty: true` to omit this section from the homepage until entries exist.
   events: {
     id: "events",
-    eyebrow: "Events & Updates",
+    eyebrow: "SATSANG & UPDATES",
     title: "Upcoming gatherings and announcements",
     subtitle:
-      "Verified schedules, observances, and announcements will appear here as they are published.",
+      "Confirmed dates, observances, and foundation announcements will appear here as they are published.",
     ctaLabel: "Visit Events page",
     ctaHref: "/events",
     hideWhenEmpty: false,
     emptyStateMessage:
-      "No upcoming events or announcements are currently scheduled. Confirmed dates and gathering details will be published here once announced.",
+      "No upcoming gatherings or announcements are currently scheduled. Confirmed dates and satsang details will be published here once announced.",
     items: [],
   },
 
-  // PLACEHOLDER CONTENT: Replace with local photographs in public/images/darshan/ when supplied.
   mediaDarshan: {
     id: "media-darshan",
-    eyebrow: "Media & Darshan",
-    title: "Spaces, gatherings, and sacred moments",
+    eyebrow: "MEDIA & WISDOM",
+    title: "Darshan, reflections, and sacred moments",
     subtitle:
-      "A visual preview of the sanctuary and community gatherings. Replace placeholders with approved photographs.",
+      "A space for sacred darshan, photography, and upcoming ISWOR Wisdom Publishing works exploring inner spirituality and Sri Ramakrishna's universal message.",
     ctaLabel: "View Media & Darshan",
     ctaHref: "/media-darshan",
     items: [
       {
         id: "darshan-1",
-        title: "Sanctuary View I",
+        title: "Darshan & Sanctuary",
         placeholderNote: "Placeholder — public/images/darshan/",
       },
       {
         id: "darshan-2",
-        title: "Sanctuary View II",
+        title: "Devotion & Kirtan",
         placeholderNote: "Placeholder — public/images/darshan/",
       },
       {
         id: "darshan-3",
-        title: "Sanctuary View III",
+        title: "Contemplation & Silence",
         placeholderNote: "Placeholder — public/images/darshan/",
       },
       {
         id: "darshan-4",
-        title: "Sanctuary View IV",
+        title: "Wisdom Publishing",
         placeholderNote: "Placeholder — public/images/darshan/",
       },
     ],
   },
 
-  // PLACEHOLDER CONTENT: Update with approved ISWR Foundation donation message when ready.
   donation: {
     id: "donation",
-    eyebrow: "Support the Foundation",
-    title: "Contribute to the work of ISWR Foundation",
+    eyebrow: "A VISION BEYOND ONE GENERATION",
+    title: "Walk with ISWOR and support the mission",
     description:
-      "Placeholder message — replace with approved guidance on supporting ISWR Foundation's ongoing charitable and spiritual work.",
+      "ISWOR is envisioned as the architecture of inner order in an age of inner noise — uniting silence, love, wisdom, and compassionate service for generations to come.",
     ctaLabel: "Donate",
     ctaHref: "/donate",
   },

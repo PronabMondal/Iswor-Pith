@@ -4,6 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/Button";
+import { useLanguage } from "@/context/LanguageContext";
+import { getLocalizedBundle } from "@/data/i18n";
 import type { NavItem } from "@/data/navigation";
 import { cn } from "@/lib/utils";
 
@@ -15,6 +17,8 @@ export interface MobileMenuProps {
 export function MobileMenu({ items, cta }: MobileMenuProps) {
   const [isOpen, setIsOpen] = useState(false);
   const pathname = usePathname();
+  const { locale } = useLanguage();
+  const { chrome } = getLocalizedBundle(locale);
 
   useEffect(() => {
     setIsOpen(false);
@@ -41,17 +45,17 @@ export function MobileMenu({ items, cta }: MobileMenuProps) {
         type="button"
         aria-expanded={isOpen}
         aria-controls="mobile-navigation"
-        aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
+        aria-label={isOpen ? chrome.closeMenuAria : chrome.openMenuAria}
         onClick={() => setIsOpen((prev) => !prev)}
         className="inline-flex h-10 items-center justify-center rounded-sm border border-border-subtle bg-bg-primary/90 px-3.5 text-sm font-medium text-text-primary transition-colors duration-200 ease-out hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent motion-reduce:transition-none"
       >
-        <span>{isOpen ? "Close" : "Menu"}</span>
+        <span>{isOpen ? chrome.closeLabel : chrome.menuLabel}</span>
       </button>
 
       {isOpen ? (
         <nav
           id="mobile-navigation"
-          aria-label="Mobile navigation"
+          aria-label={chrome.mobileNavAria}
           className="absolute inset-x-0 top-full z-50 border-b border-border-subtle bg-bg-primary px-5 py-6"
         >
           <ul className="flex flex-col gap-1">

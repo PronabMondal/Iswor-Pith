@@ -91,5 +91,13 @@ export function CoreValueIcon({ id, className }: CoreValueIconProps) {
           <path d="M7.5 19.5h9" />
         </svg>
       );
+    case "service":
+      // Minimal offering / serving hands
+      return (
+        <svg {...commonProps}>
+          <path d="M4 14.5h4.5l3 2.2c.8.6 1.9.6 2.7 0l4.3-2.9a1.4 1.4 0 0 1 1.7.2c.5.5.4 1.3-.2 1.8l-5.1 3.7a3.2 3.2 0 0 1-3.7 0l-2.7-1.8H4" />
+          <path d="M12 4.5c1.5 1.6 2.1 3.1 1.6 4.4-.3.8-.9 1.3-1.6 1.5-.7-.2-1.3-.7-1.6-1.5-.5-1.3.1-2.8 1.6-4.4Z" />
+        </svg>
+      );
   }
 }

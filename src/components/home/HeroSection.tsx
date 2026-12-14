@@ -25,11 +25,11 @@ export function HeroSection({
   return (
     <section
       id={id}
-      className="relative overflow-x-clip border-b border-border-subtle bg-bg-primary md:-mt-20 md:flex md:min-h-[680px] md:items-center md:pt-20 lg:min-h-[86vh] xl:min-h-[88vh]"
+      className="relative overflow-x-clip border-b border-border-subtle bg-bg-primary lg:flex lg:min-h-[600px] lg:items-center xl:min-h-[640px]"
     >
-      {/* Text column (stacks above image on mobile, anchors left on tablet/desktop) */}
-      <Container className="relative z-10 py-10 sm:py-12 md:py-24 lg:py-28">
-        <div className="max-w-md space-y-5 lg:max-w-lg lg:space-y-6 animate-[fade-up_600ms_ease-out_both] motion-reduce:animate-none">
+      {/* Text column (stacks above image on mobile/tablet, anchors left over white fade on desktop) */}
+      <Container className="relative z-10 py-10 sm:py-14 lg:py-24">
+        <div className="max-w-lg space-y-5 lg:max-w-md xl:max-w-xl lg:space-y-6 animate-[fade-up_600ms_ease-out_both] motion-reduce:animate-none">
           {label ? (
             <div className="flex items-center gap-3">
               <span
@@ -42,7 +42,7 @@ export function HeroSection({
             </div>
           ) : null}
 
-          <h1 className="font-serif text-[38px] leading-[1.08] font-normal tracking-[-0.015em] text-text-primary sm:text-[46px] md:text-[54px] lg:text-[66px] xl:text-[72px]">
+          <h1 className="font-serif text-[38px] leading-[1.08] font-normal tracking-[-0.015em] text-text-primary sm:text-[48px] md:text-[54px] lg:text-[56px] xl:text-[70px]">
             {title}
           </h1>
 
@@ -66,25 +66,20 @@ export function HeroSection({
         </div>
       </Container>
 
-      {/* Architectural hero image (3:2 stacked frame on mobile, shifted right & full-bleed on md+) */}
-      <div className="relative aspect-[3/2] w-full overflow-hidden border-t border-border-subtle md:absolute md:inset-y-0 md:right-0 md:left-[20%] md:w-auto md:aspect-auto md:border-t-0 lg:left-[24%] xl:left-[26%]">
+      {/* Hero banner image (right-top anchored crop on mobile/tablet, full-bleed on lg+) */}
+      <div className="relative aspect-[4/3] w-full overflow-hidden border-t border-border-subtle sm:aspect-[16/10] lg:absolute lg:inset-0 lg:aspect-auto lg:border-t-0">
         <Image
           src={image.src}
           alt={image.alt}
           fill
           priority
-          sizes="(max-width: 767px) 100vw, 80vw"
-          className="object-cover object-center md:object-[55%_55%] animate-[fade-in_700ms_ease-out_both] motion-reduce:animate-none"
+          sizes="100vw"
+          className="object-cover object-right-top animate-[fade-in_700ms_ease-out_both] motion-reduce:animate-none"
         />
-        {/* Soft left-edge blend into warm-ivory background for crisp text contrast */}
+        {/* Seamless warm-ivory left edge blend on desktop so text sits cleanly on #FFFEFA */}
         <div
           aria-hidden="true"
-          className="pointer-events-none hidden md:block absolute inset-0 bg-gradient-to-r from-bg-primary via-bg-primary/85 via-38% to-transparent to-68% lg:via-bg-primary/70 lg:via-28% lg:to-58%"
-        />
-        {/* Subtle top wash behind the translucent header on tablet/desktop */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none hidden md:block absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-bg-primary/50 to-transparent"
+          className="pointer-events-none hidden lg:block absolute inset-0 bg-gradient-to-r from-bg-primary via-bg-primary/90 via-32% to-transparent to-54%"
         />
       </div>
     </section>

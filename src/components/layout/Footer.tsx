@@ -1,22 +1,23 @@
+"use client";
+
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
-import {
-  DONATE_NAV_ITEM,
-  PRIMARY_NAV_ITEMS,
-  type NavItem,
-} from "@/data/navigation";
-import { SITE_METADATA } from "@/data/siteContent";
+import { useLanguage } from "@/context/LanguageContext";
+import { getLocalizedBundle } from "@/data/i18n";
+import type { NavItem } from "@/data/navigation";
 
 export interface FooterProps {
   siteName?: string;
   navItems?: readonly NavItem[];
 }
 
-export function Footer({
-  siteName = SITE_METADATA.name,
-  navItems = [...PRIMARY_NAV_ITEMS, DONATE_NAV_ITEM],
-}: FooterProps) {
+export function Footer({ siteName, navItems }: FooterProps) {
+  const { locale } = useLanguage();
+  const bundle = getLocalizedBundle(locale);
   const year = new Date().getFullYear();
+
+  const resolvedSiteName = siteName ?? bundle.chrome.siteName;
+  const resolvedNavItems = navItems ?? [...bundle.primaryNav, bundle.donateNav];
 
   return (
     <footer className="border-t border-border-subtle bg-bg-secondary/45">
@@ -26,16 +27,16 @@ export function Footer({
             href="/"
             className="font-serif text-lg font-medium tracking-wide text-text-primary transition-colors duration-200 hover:text-accent-hover motion-reduce:transition-none"
           >
-            {siteName}
+            {resolvedSiteName}
           </Link>
           <p className="text-xs text-text-secondary">
-            &copy; {year} {siteName}
+            &copy; <span suppressHydrationWarning>{year}</span> {resolvedSiteName}
           </p>
         </div>
 
-        <nav aria-label="Footer navigation">
+        <nav aria-label={bundle.chrome.footerNavAria}>
           <ul className="flex flex-wrap items-center gap-x-6 gap-y-2">
-            {navItems.map((item) => (
+            {resolvedNavItems.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}

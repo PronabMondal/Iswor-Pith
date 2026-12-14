@@ -1,4 +1,4 @@
-import { HERO_IMAGE, type MediaAsset } from "@/data/siteContent";
+import type { MediaAsset } from "@/data/siteContent";
 
 export type CoreValueId =
   | "spirituality"
@@ -7,7 +7,8 @@ export type CoreValueId =
   | "trust"
   | "tradition"
   | "elegance"
-  | "warmth";
+  | "warmth"
+  | "service";
 
 export interface CoreValueItem {
   id: CoreValueId;
@@ -22,6 +23,11 @@ export interface ExpertiseArea {
 
 export interface AboutHeroConfig {
   id: string;
+  label: string;
+  title: string;
+  description: string;
+  ctaLabel: string;
+  ctaHref: string;
   image: MediaAsset;
 }
 
@@ -75,27 +81,34 @@ export interface AboutPageContent {
 export const ABOUT_PAGE_CONTENT: AboutPageContent = {
   hero: {
     id: "about-hero",
+    label: "ABOUT ISWR FOUNDATION",
+    title: "The Blueprint of a New Spiritual Civilization.",
+    description:
+      "A sacred confluence where Advaita's quiet infinity meets Gaudiya Bhakti's intimate divinity — rooted in tradition, inner transformation, and service.",
+    ctaLabel: "Read Our Story",
+    ctaHref: "#about-foundation",
     image: {
-      src: HERO_IMAGE.src,
-      alt: "ISWR Foundation architectural heritage banner",
-      width: HERO_IMAGE.width,
-      height: HERO_IMAGE.height,
+      src: "/images/banners/about-hero-banner.jpg",
+      alt: "Founder-Chairman Swami Iswarananda Prabhuji in golden sunlight offering green fodder to cows at a goshala",
+      width: 1920,
+      height: 836,
     },
   },
 
   intro: {
     id: "about-foundation",
-    eyebrow: "01. ABOUT US",
-    title: "About ISWR Foundation",
-    tagline: "Rooted in Tradition. Guided by Faith. Inspired by Spirituality.",
+    eyebrow: "01. ABOUT ISWOR",
+    title: "Rooted in Tradition. Guided by Faith.",
+    tagline:
+      "Inner Spirituality is the new Dharma. Wisdom is the new Tapasya.",
     paragraphs: [
-      "ISWR Foundation is an initiative inspired by the timeless wisdom of Indian spiritual traditions, the essence of faith, and the pursuit of inner peace. Founded on the belief that spirituality is an integral part of a meaningful life, the foundation seeks to create a space where traditional knowledge, spiritual awareness, and human values come together.",
-      "Our philosophy revolves around seven guiding principles: Spirituality, Peace, Faith, Trust, Tradition, Elegance, and Warmth. These values represent our identity and shape the way we connect with individuals, preserve cultural heritage, and share the wisdom of traditional spiritual practices.",
-      "We believe that spirituality goes beyond rituals; it is a journey of self-discovery, understanding, devotion, and harmony. Through our commitment to traditional wisdom and spiritual guidance, we aspire to encourage individuals to embrace positivity, strengthen their faith, and discover a deeper sense of balance in life.",
-      "At ISWR Foundation, we envision an environment where ancient traditions remain relevant, spiritual values are cherished, and every interaction reflects sincerity, compassion, and respect.",
+      "ISWOR Foundation (Inner Spirituality and Wisdom Organisation) represents a vision of a new spiritual civilisation built upon inner spirituality, universal wisdom, devotion, self-realisation, and humanitarian service.",
+      "Conceived as a sacred confluence where Advaita's quiet infinity meets Gaudiya Bhakti's intimate divinity, ISWOR draws inspiration from the universal message of Sri Ramakrishna Paramahansa — affirming that devotion and knowledge are complementary paths towards truth.",
+      "ISWOR exists because modern humanity faces a widening alignment gap between outer activity and inner awakening. Surrounded by progress yet starved of stillness, the world has learned to move faster while forgetting how to become still.",
+      "Seeking to make spirituality relevant to modern life, ISWOR extends beyond external ritual and religious identity towards inner transformation, ethical living, conscious relationships, social responsibility, and universal compassion.",
     ],
     closingQuote:
-      "Our purpose is to bring people closer to the essence of spirituality while preserving the beauty of tradition and the values that connect us all.",
+      "ISWOR is the architecture of inner order in an age of inner noise.",
   },
 
   coreValues: {
@@ -110,19 +123,26 @@ export const ABOUT_PAGE_CONTENT: AboutPageContent = {
       { id: "tradition", label: "Tradition" },
       { id: "elegance", label: "Elegance" },
       { id: "warmth", label: "Warmth" },
+      { id: "service", label: "Service" },
     ],
   },
 
   founder: {
     id: "founder",
-    eyebrow: "02. THE FOUNDER",
-    title: "Meet Our Founder",
-    name: "Acharya Debdutta",
-    designation: "Founder – ISWR Foundation",
+    eyebrow: "02. THE FOUNDER-CHAIRMAN",
+    title: "Meet Our Founder-Chairman",
+    name: "Swami Iswarananda Prabhuji",
+    designation: "Founder-Chairman – ISWOR Foundation",
+    image: {
+      src: "/images/founder/acharya-debdutta.jpg",
+      alt: "Founder-Chairman Swami Iswarananda Prabhuji in yellow traditional attire with a lotus garland performing sacred havan",
+      width: 1080,
+      height: 1920,
+    },
     placeholderNote:
-      "Portrait placeholder — Acharya Debdutta (public/images/founder/)",
+      "Portrait placeholder — Swami Iswarananda Prabhuji (public/images/founder/)",
     bioParagraphs: [
-      "With over 28 years of experience in Vedic Astrology, Numerology, and Vastu Shastra, Acharya Debdutta is a Kolkata-based spiritual practitioner dedicated to sharing the knowledge and wisdom of traditional Indian sciences.",
+      "With over 28 years of experience in Vedic Astrology, Numerology, and Vastu Shastra, Swami Iswarananda Prabhuji is a Kolkata-based spiritual practitioner dedicated to sharing the knowledge and wisdom of traditional Indian sciences.",
       "His journey is deeply rooted in the study and practice of ancient spiritual disciplines, including Vedic Astrology (Jyotish Shastra), Kundali Analysis, Horoscope Matching, Lal Kitab, Numerology, Name Analysis, and Vastu Shastra.",
       "Over the years, his areas of practice have focused on understanding the traditional interpretations of planetary positions, numerical influences, and spatial harmony to provide individuals with guidance on different aspects of life.",
     ],
@@ -154,22 +174,22 @@ export const ABOUT_PAGE_CONTENT: AboutPageContent = {
       },
     ],
     closingParagraphs: [
-      "Through his knowledge and experience, Acharya Debdutta aims to make traditional spiritual practices accessible to individuals seeking guidance, clarity, and a deeper understanding of life's different dimensions.",
-      "As the founder of ISWR Foundation, he envisions an organization that reflects the values of spirituality, faith, trust, and tradition while creating meaningful connections with people through the wisdom of ancient Indian knowledge systems.",
+      "Standing at the meeting point of Sri Ramakrishna's timeless message and the demands of a modern, connected world, Swami Iswarananda Prabhuji works to articulate eternal spiritual wisdom in a clear contemporary language.",
+      "As Founder-Chairman of ISWOR Foundation, his vision is to protect doctrinal clarity, build a Dharma-aligned community, and shape ISWOR into an enduring sanctuary where silence, love, and wisdom become lived reality.",
     ],
   },
 
   philosophy: {
     id: "our-philosophy",
-    eyebrow: "03. OUR BELIEFS",
-    title: "Our Philosophy",
-    subheading: "A Journey of Faith, Tradition and Spiritual Harmony",
+    eyebrow: "03. OUR PHILOSOPHY",
+    title: "Advaita, Bhakti & Lived Awakening",
+    subheading: "Silence + Love + Wisdom = Liberation.",
     paragraphs: [
-      "At ISWR Foundation, we believe that the wisdom of the past holds meaningful lessons for the present and inspiration for the future.",
-      "Our philosophy is centred on the belief that spirituality should bring peace, faith should inspire strength, trust should build lasting relationships, and tradition should continue to enrich generations.",
-      "We strive to create an identity that reflects the grace of Indian heritage, the warmth of human connection, and the timeless beauty of spiritual values.",
+      "At the heart of ISWOR stands the Upanishadic proclamation — Ekam Eva Advitiyam Brahma: Reality is One, without a second. Advaita affirms that all existence rises from a single, indivisible Consciousness, dissolving fear and sectarian boundaries through the recognition of unity.",
+      "If Advaita is ISWOR's sky, Gaudiya Bhakti is its heartbeat. Guided by Sri Ramakrishna Paramahansa's truth that Prema Paramam — Love is the highest truth — ISWOR reveres devotion not as empty performance, but as a living relationship of humility, presence, and service.",
+      "Refusing to keep Dharma confined to temple walls, ISWOR insists that eternal truth must enter work, family, relationships, and character — cultivating human beings who think clearly, love deeply, act responsibly, and stand inwardly free.",
     ],
     closingQuote:
-      "ISWR Foundation is more than an identity; it represents a belief in spirituality, a respect for tradition, and a commitment to preserving the values that bring harmony to life.",
+      "As many faiths, so many paths — yet Truth is One.",
   },
 };

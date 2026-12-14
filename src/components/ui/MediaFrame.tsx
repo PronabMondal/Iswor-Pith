@@ -2,13 +2,14 @@ import Image from "next/image";
 import type { MediaAsset } from "@/data/siteContent";
 import { cn } from "@/lib/utils";
 
-type AspectRatio = "4/3" | "16/10" | "3/2" | "4/5";
+type AspectRatio = "4/3" | "16/10" | "3/2" | "4/5" | "2/3";
 
 const ASPECT_CLASSES: Record<AspectRatio, string> = {
   "4/3": "aspect-[4/3]",
   "16/10": "aspect-[16/10]",
   "3/2": "aspect-[3/2]",
   "4/5": "aspect-[4/5]",
+  "2/3": "aspect-[2/3]",
 };
 
 export interface MediaFrameProps {
@@ -17,6 +18,7 @@ export interface MediaFrameProps {
   aspectRatio?: AspectRatio;
   sizes?: string;
   hoverZoom?: boolean;
+  imageClassName?: string;
   className?: string;
 }
 
@@ -26,6 +28,7 @@ export function MediaFrame({
   aspectRatio = "4/3",
   sizes = "(max-width: 767px) 100vw, 50vw",
   hoverZoom = false,
+  imageClassName,
   className,
 }: MediaFrameProps) {
   return (
@@ -45,7 +48,8 @@ export function MediaFrame({
           className={cn(
             "object-cover object-center",
             hoverZoom &&
-              "transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+              "transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100",
+            imageClassName
           )}
         />
       ) : (

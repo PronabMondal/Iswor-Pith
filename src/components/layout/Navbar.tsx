@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Button } from "@/components/ui/Button";
+import { useLanguage } from "@/context/LanguageContext";
+import { getLocalizedBundle } from "@/data/i18n";
 import type { NavItem } from "@/data/navigation";
 import { cn } from "@/lib/utils";
 
@@ -14,13 +16,15 @@ export interface NavbarProps {
 
 export function Navbar({ items, cta, className }: NavbarProps) {
   const pathname = usePathname();
+  const { locale } = useLanguage();
+  const { chrome } = getLocalizedBundle(locale);
 
   return (
     <nav
-      aria-label="Primary navigation"
-      className={cn("hidden items-center gap-7 xl:gap-9 lg:flex", className)}
+      aria-label={chrome.primaryNavAria}
+      className={cn("hidden shrink-0 items-center gap-5 xl:gap-8 lg:flex", className)}
     >
-      <ul className="flex items-center gap-5 xl:gap-8">
+      <ul className="flex items-center gap-4 xl:gap-7">
         {items.map((item) => {
           const isActive =
             item.href === "/"

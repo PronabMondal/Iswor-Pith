@@ -1,0 +1,102 @@
+"use client";
+
+import { AboutSection } from "@/components/home/AboutSection";
+import { ActivitiesSection } from "@/components/home/ActivitiesSection";
+import { DonationSection } from "@/components/home/DonationSection";
+import { EventsSection } from "@/components/home/EventsSection";
+import { HeroSection } from "@/components/home/HeroSection";
+import { IntroSection } from "@/components/home/IntroSection";
+import { MediaDarshanSection } from "@/components/home/MediaDarshanSection";
+import { WorkAreasSection } from "@/components/home/WorkAreasSection";
+import { useLanguage } from "@/context/LanguageContext";
+import { getLocalizedBundle } from "@/data/i18n";
+
+export function HomePageClient() {
+  const { locale } = useLanguage();
+  const {
+    hero,
+    intro,
+    workAreas,
+    about,
+    activities,
+    events,
+    mediaDarshan,
+    donation,
+  } = getLocalizedBundle(locale).home;
+
+  return (
+    <>
+      <HeroSection
+        id={hero.id}
+        label={hero.label}
+        title={hero.title}
+        description={hero.description}
+        ctaLabel={hero.ctaLabel}
+        ctaHref={hero.ctaHref}
+        image={hero.image}
+      />
+      <IntroSection
+        id={intro.id}
+        eyebrow={intro.eyebrow}
+        title={intro.title}
+        description={intro.description}
+        ctaLabel={intro.ctaLabel}
+        ctaHref={intro.ctaHref}
+      />
+      <WorkAreasSection
+        id={workAreas.id}
+        eyebrow={workAreas.eyebrow}
+        title={workAreas.title}
+        subtitle={workAreas.subtitle}
+        items={workAreas.items}
+      />
+      <AboutSection
+        id={about.id}
+        eyebrow={about.eyebrow}
+        title={about.title}
+        paragraphs={about.paragraphs}
+        ctaLabel={about.ctaLabel}
+        ctaHref={about.ctaHref}
+        image={about.image}
+        placeholderNote={about.placeholderNote}
+      />
+      <ActivitiesSection
+        id={activities.id}
+        eyebrow={activities.eyebrow}
+        title={activities.title}
+        subtitle={activities.subtitle}
+        ctaLabel={activities.ctaLabel}
+        ctaHref={activities.ctaHref}
+        items={activities.items}
+      />
+      <EventsSection
+        id={events.id}
+        eyebrow={events.eyebrow}
+        title={events.title}
+        subtitle={events.subtitle}
+        ctaLabel={events.ctaLabel}
+        ctaHref={events.ctaHref}
+        hideWhenEmpty={events.hideWhenEmpty}
+        emptyStateMessage={events.emptyStateMessage}
+        items={events.items}
+      />
+      <MediaDarshanSection
+        id={mediaDarshan.id}
+        eyebrow={mediaDarshan.eyebrow}
+        title={mediaDarshan.title}
+        subtitle={mediaDarshan.subtitle}
+        ctaLabel={mediaDarshan.ctaLabel}
+        ctaHref={mediaDarshan.ctaHref}
+        items={mediaDarshan.items}
+      />
+      <DonationSection
+        id={donation.id}
+        eyebrow={donation.eyebrow}
+        title={donation.title}
+        description={donation.description}
+        ctaLabel={donation.ctaLabel}
+        ctaHref={donation.ctaHref}
+      />
+    </>
+  );
+}
