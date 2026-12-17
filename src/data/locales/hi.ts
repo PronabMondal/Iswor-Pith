@@ -1,4 +1,5 @@
 import { ABOUT_PAGE_CONTENT } from "@/data/aboutContent";
+import { ACTIVITIES_PAGE_CONTENT } from "@/data/activitiesContent";
 import type { LocalizedBundle } from "@/data/i18nTypes";
 import { HOME_SECTIONS } from "@/data/siteContent";
 
@@ -269,6 +270,79 @@ export const HI_TRANSLATIONS: LocalizedBundle = {
         "धर्म को मंदिर की दीवारों तक सीमित न रखते हुए ईश्वर इस बात पर बल देता है कि शाश्वत सत्य कार्य, परिवार, संबंधों और चरित्र में उतरना चाहिए — ताकि ऐसे मनुष्य गढ़े जा सकें जो स्पष्ट सोचें, गहराई से प्रेम करें, जिम्मेदारी से कार्य करें और भीतर से स्वतंत्र रहें।",
       ],
       closingQuote: "जितने मत, उतने पथ — फिर भी सत्य एक है।",
+    },
+  },
+
+  activities: {
+    hero: {
+      ...ACTIVITIES_PAGE_CONTENT.hero,
+      label: "01 / परिचय",
+      title: "हमारी गतिविधियाँ",
+      tagline: "छह पहल। एक उद्देश्य। एक बेहतर समाज की ओर यात्रा।",
+    },
+    overview: {
+      ...ACTIVITIES_PAGE_CONTENT.overview,
+      label: "02 / गतिविधियाँ देखें",
+      title: "हमारी छह पहल",
+      exploreLabel: "और जानें",
+    },
+    initiatives: [
+      {
+        ...ACTIVITIES_PAGE_CONTENT.initiatives[0]!,
+        sectionLabel: "01 / हमारी पहल",
+        title: "ईश्वर आश्रम (2026–2028)",
+        introText:
+          "मौन, प्रज्ञा और भक्ति का एक जीवंत विश्वविद्यालय — पीढ़ियों तक धड़कने वाले हृदय के रूप में कल्पित।",
+      },
+      {
+        ...ACTIVITIES_PAGE_CONTENT.initiatives[1]!,
+        sectionLabel: "02 / हमारी पहल",
+        title: "ऑनलाइन आध्यात्मिक विश्वविद्यालय",
+        introText:
+          "एक सीमाहीन मंच जहाँ प्राचीन प्रज्ञा और आधुनिक डिजिटल दक्षता का संगम होता है।",
+      },
+      {
+        ...ACTIVITIES_PAGE_CONTENT.initiatives[2]!,
+        sectionLabel: "03 / हमारी पहल",
+        title: "ईश्वर सेवा मंडल",
+        introText:
+          "क्योंकि सेवा के बिना आध्यात्मिकता अधूरी है — ईश्वर केवल आस्तिक नहीं, करुणा के योद्धा गढ़ता है।",
+      },
+      {
+        ...ACTIVITIES_PAGE_CONTENT.initiatives[3]!,
+        sectionLabel: "04 / हमारी पहल",
+        title: "ईश्वर प्रज्ञा प्रकाशन",
+        introText:
+          "आंदोलन को भविष्य की भाषा में संवाद करने में सक्षम बनाने हेतु पुस्तकें, वृत्तचित्र और पॉडकास्ट।",
+      },
+      {
+        ...ACTIVITIES_PAGE_CONTENT.initiatives[4]!,
+        sectionLabel: "05 / हमारी पहल",
+        title: "ग्लोबल सत्संग नेटवर्क",
+        introText:
+          "एक भावी वैश्विक नेटवर्क (चरण 1: 2026–2036) जिसका मूल सूत्र है: मौन + प्रेम + प्रज्ञा = मुक्ति।",
+      },
+      {
+        ...ACTIVITIES_PAGE_CONTENT.initiatives[5]!,
+        sectionLabel: "06 / हमारी पहल",
+        title: "युवा एवं अंतर्जागरण",
+        introText:
+          "युवा मनों को स्पष्टता, सुदृढ़ता और सार्थक जीवन की ओर मार्गदर्शन।",
+      },
+    ],
+    gallery: {
+      ...ACTIVITIES_PAGE_CONTENT.gallery,
+      label: "हमारी यात्रा",
+      title: "हमारी यात्रा को दर्शाते क्षण",
+      subtitle:
+        "फाउंडेशन के मौजूदा छायाचित्रों के साथ आगामी गतिविधियों के चित्रों के लिए समर्पित गैलरी स्थान।",
+    },
+    cta: {
+      ...ACTIVITIES_PAGE_CONTENT.cta,
+      title: "हमारी यात्रा का हिस्सा बनें",
+      description: "हमसे जुड़ें और एक सार्थक उद्देश्य में योगदान दें।",
+      primaryCtaLabel: "जुड़ें",
+      secondaryCtaLabel: "संपर्क करें",
     },
   },
 

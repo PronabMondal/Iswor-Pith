@@ -1,4 +1,5 @@
 import type { AboutPageContent } from "@/data/aboutContent";
+import type { ActivitiesPageContent } from "@/data/activitiesContent";
 import type { NavItem } from "@/data/navigation";
 import type { HomeSectionsContent } from "@/data/siteContent";
 
@@ -32,5 +33,6 @@ export interface LocalizedBundle {
   donateNav: NavItem;
   home: HomeSectionsContent;
   about: AboutPageContent;
+  activities: ActivitiesPageContent;
   subpages: SubpageLabels;
 }

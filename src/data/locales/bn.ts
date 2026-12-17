@@ -1,4 +1,5 @@
 import { ABOUT_PAGE_CONTENT } from "@/data/aboutContent";
+import { ACTIVITIES_PAGE_CONTENT } from "@/data/activitiesContent";
 import type { LocalizedBundle } from "@/data/i18nTypes";
 import { HOME_SECTIONS } from "@/data/siteContent";
 
@@ -269,6 +270,79 @@ export const BN_TRANSLATIONS: LocalizedBundle = {
         "ধর্মকে কেবল মন্দিরের প্রাচীরে আবদ্ধ না রেখে ঈশ্বর মনে করে চিরন্তন সত্যকে কর্ম, পরিবার, সম্পর্ক ও চরিত্রে প্রবেশ করতে হবে — যাতে মানুষ স্পষ্ট চিন্তা, গভীর ভালোবাসা, দায়িত্বশীল কর্ম ও অন্তরের স্বাধীনতায় প্রতিষ্ঠিত হতে পারে।",
       ],
       closingQuote: "যত মত, তত পথ — তবুও সত্য এক।",
+    },
+  },
+
+  activities: {
+    hero: {
+      ...ACTIVITIES_PAGE_CONTENT.hero,
+      label: "০১ / পরিচিতি",
+      title: "আমাদের কার্যক্রম",
+      tagline: "ছয়টি উদ্যোগ। একটি উদ্দেশ্য। উন্নত সমাজের পথে যাত্রা।",
+    },
+    overview: {
+      ...ACTIVITIES_PAGE_CONTENT.overview,
+      label: "০২ / কার্যক্রম অন্বেষণ",
+      title: "আমাদের ছয়টি উদ্যোগ",
+      exploreLabel: "আরও জানুন",
+    },
+    initiatives: [
+      {
+        ...ACTIVITIES_PAGE_CONTENT.initiatives[0]!,
+        sectionLabel: "০১ / আমাদের উদ্যোগ",
+        title: "ঈশ্বর আশ্রম (২০২৬–২০২৮)",
+        introText:
+          "নীরবতা, প্রজ্ঞা ও ভক্তির এক জীবন্ত বিশ্ববিদ্যালয় — প্রজন্মের পর প্রজন্ম ধরে স্পন্দিত হৃদয় হিসেবে কল্পিত।",
+      },
+      {
+        ...ACTIVITIES_PAGE_CONTENT.initiatives[1]!,
+        sectionLabel: "০২ / আমাদের উদ্যোগ",
+        title: "অনলাইন আধ্যাত্মিক বিশ্ববিদ্যালয়",
+        introText:
+          "এক সীমাহীন মঞ্চ যেখানে প্রাচীন প্রজ্ঞা ও আধুনিক ডিজিটাল দক্ষতার মিলন ঘটে।",
+      },
+      {
+        ...ACTIVITIES_PAGE_CONTENT.initiatives[2]!,
+        sectionLabel: "০৩ / আমাদের উদ্যোগ",
+        title: "ঈশ্বর সেবা মণ্ডল",
+        introText:
+          "কারণ সেবা ব্যতীত আধ্যাত্মিকতা অসম্পূর্ণ — ঈশ্বর কেবল বিশ্বাসী নয়, করুণার যোদ্ধা গড়ে তোলে।",
+      },
+      {
+        ...ACTIVITIES_PAGE_CONTENT.initiatives[3]!,
+        sectionLabel: "০৪ / আমাদের উদ্যোগ",
+        title: "ঈশ্বর প্রজ্ঞা প্রকাশনা",
+        introText:
+          "ভবিষ্যতের ভাষায় এই আন্দোলনকে পৌঁছে দিতে গ্রন্থ, তথ্যচিত্র ও পডকাস্ট।",
+      },
+      {
+        ...ACTIVITIES_PAGE_CONTENT.initiatives[4]!,
+        sectionLabel: "০৫ / আমাদের উদ্যোগ",
+        title: "গ্লোবাল সৎসঙ্গ নেটওয়ার্ক",
+        introText:
+          "এক ভবিষ্যৎ বৈশ্বিক নেটওয়ার্ক (পর্ব ১: ২০২৬–২০৩৬) যার মূল সূত্র: নীরবতা + প্রেম + প্রজ্ঞা = মুক্তি।",
+      },
+      {
+        ...ACTIVITIES_PAGE_CONTENT.initiatives[5]!,
+        sectionLabel: "০৬ / আমাদের উদ্যোগ",
+        title: "যুবসমাজ ও অন্তর্জাগরণ",
+        introText:
+          "তরুণ মনকে স্বচ্ছতা, দৃঢ়তা ও উদ্দেশ্যমূলক জীবনযাপনের পথে পরিচালিত করা।",
+      },
+    ],
+    gallery: {
+      ...ACTIVITIES_PAGE_CONTENT.gallery,
+      label: "আমাদের যাত্রা",
+      title: "আমাদের যাত্রার প্রতিফলন",
+      subtitle:
+        "ফাউন্ডেশনের বিদ্যমান আলোকচিত্র এবং আসন্ন কার্যক্রমের ছবির জন্য নির্ধারিত গ্যালারি স্থান।",
+    },
+    cta: {
+      ...ACTIVITIES_PAGE_CONTENT.cta,
+      title: "আমাদের যাত্রার অংশ হোন",
+      description: "আমাদের সাথে যুক্ত হোন এবং একটি অর্থবহ উদ্দেশ্যে অবদান রাখুন।",
+      primaryCtaLabel: "যুক্ত হোন",
+      secondaryCtaLabel: "যোগাযোগ করুন",
     },
   },
 
