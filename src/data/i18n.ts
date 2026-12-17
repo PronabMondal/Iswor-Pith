@@ -1,5 +1,6 @@
 import type { Locale } from "@/context/LanguageContext";
 import { ABOUT_PAGE_CONTENT } from "@/data/aboutContent";
+import { ACTIVITIES_PAGE_CONTENT } from "@/data/activitiesContent";
 import type { LocalizedBundle } from "@/data/i18nTypes";
 import { BN_TRANSLATIONS } from "@/data/locales/bn";
 import { HI_TRANSLATIONS } from "@/data/locales/hi";
@@ -22,6 +23,7 @@ const EN_TRANSLATIONS: LocalizedBundle = {
   donateNav: DONATE_NAV_ITEM,
   home: HOME_SECTIONS,
   about: ABOUT_PAGE_CONTENT,
+  activities: ACTIVITIES_PAGE_CONTENT,
   subpages: {
     activitiesTitle: "Activities",
     eventsTitle: "Events",

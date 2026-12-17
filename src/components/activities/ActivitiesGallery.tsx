@@ -13,20 +13,20 @@ export interface ActivitiesGalleryProps {
   label: string;
   title: string;
   subtitle?: string;
+  closeLabel?: string;
+  prevLabel?: string;
+  nextLabel?: string;
   items: readonly GalleryPhotoItem[];
 }
-
-const ASPECT_CLASSES: Record<NonNullable<GalleryPhotoItem["aspectRatio"]>, string> = {
-  "4/3": "aspect-[4/3]",
-  "4/5": "aspect-[4/5]",
-  "1/1": "aspect-square",
-};
 
 export function ActivitiesGallery({
   id = "our-journey",
   label,
   title,
   subtitle,
+  closeLabel = "Close",
+  prevLabel = "Prev",
+  nextLabel = "Next",
   items,
 }: ActivitiesGalleryProps) {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
@@ -95,38 +95,25 @@ export function ActivitiesGallery({
           />
         </Reveal>
 
-        {/* Masonry-style editorial arrangement */}
-        <div className="columns-1 gap-5 space-y-5 sm:columns-2 lg:columns-3 lg:gap-6 lg:space-y-6">
-          {items.map((item, index) => {
-            const aspectClass = ASPECT_CLASSES[item.aspectRatio ?? "4/3"];
-
-            return (
-              <Reveal
-                key={item.id}
-                delayMs={index * 55}
-                className="break-inside-avoid"
+        <div className="grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-8 lg:gap-y-12">
+          {items.map((item, index) => (
+            <Reveal key={item.id} delayMs={index * 55}>
+              <button
+                type="button"
+                onClick={(event) => {
+                  lastTriggerRef.current = event.currentTarget;
+                  setActiveIndex(index);
+                }}
+                aria-label={`Open gallery view: ${item.title}`}
+                className="group block w-full text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
               >
-                <button
-                  type="button"
-                  onClick={(event) => {
-                    lastTriggerRef.current = event.currentTarget;
-                    setActiveIndex(index);
-                  }}
-                  aria-label={`Open gallery view: ${item.title}`}
-                  className="group block w-full border border-border-subtle bg-surface-white text-left transition-colors duration-200 hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent motion-reduce:transition-none"
-                >
-                  <div
-                    className={cn(
-                      "relative w-full overflow-hidden bg-bg-secondary/70",
-                      aspectClass
-                    )}
-                  >
-                    {item.image ? (
-                      <Image
-                        src={item.image.src}
-                        alt={item.image.alt}
-                        fill
-                        sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
+                <div className="relative aspect-[4/3] w-full overflow-hidden border border-border-subtle bg-bg-secondary/70 transition-colors duration-200 group-hover:border-accent/70 motion-reduce:transition-none">
+                  {item.image ? (
+                    <Image
+                      src={item.image.src}
+                      alt={item.image.alt}
+                      fill
+                      sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
                         className={cn(
                           "object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100",
                           item.imageClassName ?? "object-center"
@@ -147,7 +134,7 @@ export function ActivitiesGallery({
                     )}
                   </div>
 
-                  <div className="border-t border-border-subtle px-5 py-4">
+                  <div className="pt-3.5">
                     <h3 className="font-serif text-xl font-normal text-text-primary transition-colors duration-200 group-hover:text-accent-hover motion-reduce:transition-none">
                       {item.title}
                     </h3>
@@ -157,8 +144,7 @@ export function ActivitiesGallery({
                   </div>
                 </button>
               </Reveal>
-            );
-          })}
+          ))}
         </div>
       </Container>
 
@@ -193,7 +179,7 @@ export function ActivitiesGallery({
                 aria-label="Close gallery preview"
                 className="border border-border-subtle bg-surface-white px-3 py-1.5 text-xs font-medium tracking-wide text-text-primary transition-colors hover:border-accent hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
-                Close &times;
+                {closeLabel} &times;
               </button>
             </div>
 
@@ -234,7 +220,7 @@ export function ActivitiesGallery({
                   aria-label="Previous gallery item"
                   className="border border-border-subtle bg-surface-white px-3.5 py-1.5 text-xs font-medium text-text-primary transition-colors hover:border-accent hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                 >
-                  &larr; Prev
+                  &larr; {prevLabel}
                 </button>
                 <button
                   type="button"
@@ -242,7 +228,7 @@ export function ActivitiesGallery({
                   aria-label="Next gallery item"
                   className="border border-border-subtle bg-surface-white px-3.5 py-1.5 text-xs font-medium text-text-primary transition-colors hover:border-accent hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                 >
-                  Next &rarr;
+                  {nextLabel} &rarr;
                 </button>
               </div>
             </div>

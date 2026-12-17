@@ -107,18 +107,18 @@ export const ACTIVITIES_PAGE_CONTENT: ActivitiesPageContent = {
   initiatives: [
     {
       id: "ashram",
-      sectionLabel: "03 / OUR INITIATIVES",
-      title: "Ashram",
+      sectionLabel: "01 / OUR INITIATIVES",
+      title: "ISWOR Ashram (2026–2028)",
       href: "#ashram",
       cardPlaceholderNote:
         "Ashram photograph — public/images/activities/ashram-card.jpg",
       primaryPlaceholderNote:
         "Ashram main photograph — public/images/activities/ashram-main.jpg",
       introText:
-        "Placeholder introduction for Ashram — replace with confirmed details about ISWR Foundation's ashram space, daily spiritual atmosphere, and sanctuary vision.",
+        "A living university of silence, wisdom, and devotion — envisioned as the heart that beats for generations.",
       detailParagraphs: [
-        "Editable description block 1 for Ashram: add verified information on the purpose, contemplative environment, and spiritual disciplines nurtured within the ashram.",
-        "Editable description block 2 for Ashram: include confirmed visitor guidance, observance schedules, or community welcoming details once finalised.",
+        "Planned for 2026–2028, the proposed ISWOR Ashram is designed as a sanctuary for contemplation, sacred study, and communal upliftment.",
+        "Its envisioned spaces include meditation domes, a Kali–Krishna Sangam Mandir, a spiritual healing courtyard, the Sri Ramakrishna Universal Wisdom Library, a Bhakti music and kirtan hall, and a youth spiritual innovation centre.",
       ],
       editableHint:
         "Content placeholder — update Ashram copy and images in src/data/activitiesContent.ts.",
@@ -137,18 +137,18 @@ export const ACTIVITIES_PAGE_CONTENT: ActivitiesPageContent = {
     },
     {
       id: "education",
-      sectionLabel: "04 / OUR INITIATIVES",
-      title: "Education",
+      sectionLabel: "02 / OUR INITIATIVES",
+      title: "Online Spiritual University",
       href: "#education",
       cardPlaceholderNote:
         "Education photograph — public/images/activities/education-card.jpg",
       primaryPlaceholderNote:
         "Education main photograph — public/images/activities/education-main.jpg",
       introText:
-        "Placeholder introduction for Education — replace with confirmed details about ISWR Foundation's educational ethos, study initiatives, and value-based learning.",
+        "A borderless platform where ancient wisdom meets digital mastery.",
       detailParagraphs: [
-        "Editable description block 1 for Education: outline verified study areas, traditional knowledge preservation, and learning objectives guided by the foundation.",
-        "Editable description block 2 for Education: add confirmed details on workshops, study materials, or learning formats when available.",
+        "The proposed ISWOR Online Spiritual University is envisioned as an accessible learning space bringing timeless spiritual principles into everyday modern life.",
+        "Planned areas of study include meditation, Bhakti psychology, dharma-based leadership, relationship healing, spiritual parenting, mind-body alignment, karma design, and life purpose.",
       ],
       editableHint:
         "Content placeholder — update Education copy and images in src/data/activitiesContent.ts.",
@@ -167,18 +167,18 @@ export const ACTIVITIES_PAGE_CONTENT: ActivitiesPageContent = {
     },
     {
       id: "seva",
-      sectionLabel: "05 / OUR INITIATIVES",
-      title: "Seva",
+      sectionLabel: "03 / OUR INITIATIVES",
+      title: "ISWOR Seva Mandal",
       href: "#seva",
       cardPlaceholderNote:
         "Seva photograph — public/images/activities/seva-card.jpg",
       primaryPlaceholderNote:
         "Seva main photograph — public/images/activities/seva-main.jpg",
       introText:
-        "Placeholder introduction for Seva — replace with confirmed details describing ISWR Foundation's spirit of selfless service and community care.",
+        "Because spirituality without service is incomplete — ISWOR creates not believers, but warriors of compassion.",
       detailParagraphs: [
-        "Editable description block 1 for Seva: describe the foundation's verified service principles and areas of compassionate community support.",
-        "Editable description block 2 for Seva: share confirmed guidance on how volunteers and well-wishers can participate once programmes are finalised.",
+        "ISWOR Seva Mandal is the foundation's humanitarian wing, dedicated to translating inner awakening into practical care for communities in need.",
+        "Proposed humanitarian initiatives include feeding programmes, education support, rural upliftment, women's empowerment, mental-health counselling, and youth guidance away from addiction.",
       ],
       editableHint:
         "Content placeholder — update Seva copy and images in src/data/activitiesContent.ts.",
@@ -197,18 +197,18 @@ export const ACTIVITIES_PAGE_CONTENT: ActivitiesPageContent = {
     },
     {
       id: "publishing",
-      sectionLabel: "06 / OUR INITIATIVES",
-      title: "Publishing",
+      sectionLabel: "04 / OUR INITIATIVES",
+      title: "ISWOR Wisdom Publishing",
       href: "#publishing",
       cardPlaceholderNote:
         "Publishing photograph — public/images/activities/publishing-card.jpg",
       primaryPlaceholderNote:
         "Publishing main photograph — public/images/activities/publishing-main.jpg",
       introText:
-        "Placeholder introduction for Publishing — replace with confirmed details about ISWR Foundation's publications, writings, and spiritual literature.",
+        "Books, documentaries, and podcasts designed to help the movement speak in the language of the future.",
       detailParagraphs: [
-        "Editable description block 1 for Publishing: describe verified editorial goals, themes explored, and the preservation of traditional insights in print or digital form.",
-        "Editable description block 2 for Publishing: list confirmed books, journals, or study resources once titles are officially released.",
+        "ISWOR Wisdom Publishing is a planned knowledge and media initiative exploring inner spirituality pathways, Bhakti Sutras, the Kali–Krishna unified doctrine, and Sri Ramakrishna for the modern mind.",
+        "The publishing wing is structured to grow into books, articles, documentaries, podcasts, and digital publications as works are released.",
       ],
       editableHint:
         "Content placeholder — update Publishing copy and images in src/data/activitiesContent.ts.",
@@ -227,18 +227,18 @@ export const ACTIVITIES_PAGE_CONTENT: ActivitiesPageContent = {
     },
     {
       id: "satsang",
-      sectionLabel: "07 / OUR INITIATIVES",
-      title: "Satsang",
+      sectionLabel: "05 / OUR INITIATIVES",
+      title: "Global Satsang Network",
       href: "#satsang",
       cardPlaceholderNote:
         "Satsang photograph — public/images/activities/satsang-card.jpg",
       primaryPlaceholderNote:
         "Satsang main photograph — public/images/activities/satsang-main.jpg",
       introText:
-        "Placeholder introduction for Satsang — replace with confirmed details about spiritual gatherings, discourses, and shared contemplation.",
+        "A future global network (Phase 1: 2026–2036) carrying one luminous formula: Silence + Love + Wisdom = Liberation.",
       detailParagraphs: [
-        "Editable description block 1 for Satsang: describe the atmosphere of dialogue, devotion, and reflective fellowship envisioned for seekers.",
-        "Editable description block 2 for Satsang: add confirmed gathering rhythms, themes, or participation details when announced.",
+        "The ISWOR Global Satsang Network envisions connected chapters across India and the world, uniting seekers in shared contemplation and devotion.",
+        "Planned chapters span Kolkata, Hooghly, Burdwan, Purulia, Bankura, Uttarakhand, Uttar Pradesh, Kerala, and Karnataka, alongside international chapters in the United Kingdom, the USA, Dubai, and the African continent.",
       ],
       editableHint:
         "Content placeholder — update Satsang copy and images in src/data/activitiesContent.ts.",
@@ -257,18 +257,18 @@ export const ACTIVITIES_PAGE_CONTENT: ActivitiesPageContent = {
     },
     {
       id: "youth",
-      sectionLabel: "08 / OUR INITIATIVES",
-      title: "Youth",
+      sectionLabel: "06 / OUR INITIATIVES",
+      title: "Youth & Inner Awakening",
       href: "#youth",
       cardPlaceholderNote:
         "Youth photograph — public/images/activities/youth-card.jpg",
       primaryPlaceholderNote:
         "Youth main photograph — public/images/activities/youth-main.jpg",
       introText:
-        "Placeholder introduction for Youth — replace with confirmed details about ISWR Foundation's engagement with young minds, character, and purposeful living.",
+        "Guiding young minds toward clarity, resilience, and purposeful living.",
       detailParagraphs: [
-        "Editable description block 1 for Youth: add verified information on nurturing inner clarity, ethical values, and spiritual curiosity among youth.",
-        "Editable description block 2 for Youth: outline confirmed youth dialogues, mentorship, or community participation initiatives when available.",
+        "Through the proposed youth spiritual innovation centre at ISWOR Ashram and youth guidance away from addiction under ISWOR Seva Mandal, the foundation places young people at the heart of renewal.",
+        "These planned efforts aim to nurture inner strength, ethical leadership, and compassionate service for the next generation.",
       ],
       editableHint:
         "Content placeholder — update Youth copy and images in src/data/activitiesContent.ts.",

@@ -1,13 +1,12 @@
-import Image from "next/image";
 import { Container } from "@/components/ui/Container";
-import type { MediaAsset } from "@/data/siteContent";
+import type { InitiativeItem } from "@/data/activitiesContent";
 
 export interface ActivitiesHeroProps {
   id?: string;
   label: string;
   title: string;
   tagline: string;
-  image: MediaAsset;
+  initiatives: readonly InitiativeItem[];
 }
 
 export function ActivitiesHero({
@@ -15,52 +14,72 @@ export function ActivitiesHero({
   label,
   title,
   tagline,
-  image,
+  initiatives,
 }: ActivitiesHeroProps) {
   return (
     <section
       id={id}
-      className="relative overflow-x-clip border-b border-border-subtle bg-bg-primary lg:flex lg:min-h-[580px] lg:items-center xl:min-h-[640px]"
+      className="border-b border-border-subtle bg-bg-primary py-14 sm:py-20 lg:py-24"
     >
-      {/* Editorial text column (stacks above image on mobile/tablet, anchors left over cream fade on lg+) */}
-      <Container className="relative z-10 py-12 sm:py-16 lg:py-24">
-        <div className="max-w-xl space-y-5 lg:max-w-lg xl:max-w-xl lg:space-y-6 animate-[fade-up_600ms_ease-out_both] motion-reduce:animate-none">
-          <div className="flex items-center gap-3">
-            <span
-              aria-hidden="true"
-              className="inline-block h-px w-8 shrink-0 bg-accent"
-            />
-            <p className="text-[11px] font-medium tracking-[0.2em] text-text-secondary uppercase sm:text-xs">
-              {label}
+      <Container>
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end lg:gap-16">
+          {/* Editorial page header */}
+          <div className="space-y-5 lg:col-span-7 lg:space-y-6 animate-[fade-up_600ms_ease-out_both] motion-reduce:animate-none">
+            <div className="flex items-center gap-3">
+              <span
+                aria-hidden="true"
+                className="inline-block h-px w-8 shrink-0 bg-accent"
+              />
+              <p className="text-[11px] font-medium tracking-[0.2em] text-text-secondary uppercase sm:text-xs">
+                {label}
+              </p>
+            </div>
+
+            <h1 className="font-serif text-[40px] leading-[1.06] font-normal tracking-[-0.015em] text-text-primary sm:text-[52px] md:text-[58px] lg:text-[68px]">
+              {title}
+            </h1>
+
+            <p className="max-w-xl border-l-2 border-accent pl-4 font-serif text-[21px] leading-snug text-text-primary/85 sm:text-[25px] lg:text-[27px]">
+              {tagline}
             </p>
           </div>
 
-          <h1 className="font-serif text-[42px] leading-[1.06] font-normal tracking-[-0.015em] text-text-primary sm:text-[52px] md:text-[60px] lg:text-[68px] xl:text-[76px]">
-            {title}
-          </h1>
-
-          <p className="max-w-md border-l-2 border-accent pl-4 font-serif text-[22px] leading-snug text-text-primary/85 sm:text-[26px] lg:text-[28px]">
-            {tagline}
-          </p>
+          {/* Quick jump-index for the 6 initiatives */}
+          <nav
+            aria-label="Initiatives index"
+            className="lg:col-span-5 animate-[fade-up_650ms_ease-out_both] motion-reduce:animate-none"
+          >
+            <ul className="grid grid-cols-2 gap-x-6 border-t border-border-subtle sm:grid-cols-3 lg:grid-cols-2">
+              {initiatives.map((item, index) => (
+                <li
+                  key={item.id}
+                  className="border-b border-border-subtle transition-colors duration-200 hover:border-accent motion-reduce:transition-none"
+                >
+                  <a
+                    href={item.href}
+                    className="group flex items-center justify-between gap-2 py-3 text-sm text-text-secondary transition-colors duration-200 hover:text-text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent motion-reduce:transition-none"
+                  >
+                    <span className="flex items-baseline gap-2.5">
+                      <span className="text-[11px] font-medium tracking-[0.16em] text-accent-hover tabular-nums">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <span className="font-serif text-lg text-text-primary transition-colors group-hover:text-accent-hover">
+                        {item.title}
+                      </span>
+                    </span>
+                    <span
+                      aria-hidden="true"
+                      className="text-xs text-text-secondary/70 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-accent-hover motion-reduce:transition-none"
+                    >
+                      &rarr;
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </div>
       </Container>
-
-      {/* Full-width foundation photograph (tightly framed on mobile/tablet, full-bleed on lg+) */}
-      <div className="relative aspect-[4/3] w-full overflow-hidden border-t border-border-subtle sm:aspect-[16/10] lg:absolute lg:inset-0 lg:aspect-auto lg:border-t-0">
-        <Image
-          src={image.src}
-          alt={image.alt}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-[84%_center] sm:object-right animate-[fade-in_700ms_ease-out_both] motion-reduce:animate-none"
-        />
-        {/* Seamless warm-ivory left edge blend on desktop so typography stays crisp on #FFFEFA */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none hidden lg:block absolute inset-0 bg-gradient-to-r from-bg-primary via-bg-primary/90 via-38% to-transparent to-58%"
-        />
-      </div>
     </section>
   );
 }
