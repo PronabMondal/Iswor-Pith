@@ -11,6 +11,7 @@ import { HOME_SECTIONS, SITE_METADATA } from "@/data/siteContent";
 const EN_TRANSLATIONS: LocalizedBundle = {
   chrome: {
     siteName: SITE_METADATA.name,
+    headerBrandName: "ISWOR",
     primaryNavAria: "Primary navigation",
     mobileNavAria: "Mobile navigation",
     footerNavAria: "Footer navigation",

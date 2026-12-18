@@ -6,6 +6,7 @@ import type { HomeSectionsContent } from "@/data/siteContent";
 
 export interface ChromeLabels {
   siteName: string;
+  headerBrandName: string;
   primaryNavAria: string;
   mobileNavAria: string;
   footerNavAria: string;

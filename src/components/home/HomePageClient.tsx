@@ -34,6 +34,7 @@ export function HomePageClient() {
         ctaLabel={hero.ctaLabel}
         ctaHref={hero.ctaHref}
         image={hero.image}
+        images={hero.images}
       />
       <IntroSection
         id={intro.id}

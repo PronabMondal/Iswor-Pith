@@ -301,7 +301,7 @@ export const ACTIVITIES_PAGE_CONTENT: ActivitiesPageContent = {
           "Existing foundation photograph — Goshala care and compassionate service.",
         image: {
           src: "/images/banners/about-hero-banner.jpg",
-          alt: "Founder-Chairman Swami Iswarananda Prabhuji in golden sunlight offering green fodder to cows at a goshala",
+          alt: "Founder-Chairman Swami Iswaranand Prabhuji Maharaj in golden sunlight offering green fodder to cows at a goshala",
           width: 1920,
           height: 836,
         },
@@ -331,7 +331,7 @@ export const ACTIVITIES_PAGE_CONTENT: ActivitiesPageContent = {
           "Existing foundation photograph — Traditional havan ceremony led by the Founder-Chairman.",
         image: {
           src: "/images/founder/acharya-debdutta.jpg",
-          alt: "Founder-Chairman Swami Iswarananda Prabhuji performing sacred havan",
+          alt: "Founder-Chairman Swami Iswaranand Prabhuji Maharaj performing sacred havan",
           width: 1080,
           height: 1920,
         },

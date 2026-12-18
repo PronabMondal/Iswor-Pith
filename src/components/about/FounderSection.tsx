@@ -55,7 +55,7 @@ export function FounderSection({
                 />
               </div>
               <div className="border-l-2 border-accent pl-4">
-                <h3 className="font-serif text-[28px] leading-tight font-normal text-text-primary sm:text-[32px]">
+                <h3 className="whitespace-pre-line font-serif text-[28px] leading-tight font-normal text-text-primary sm:text-[32px]">
                   {name}
                 </h3>
                 <p className="mt-1 text-sm font-medium tracking-wide text-text-secondary">

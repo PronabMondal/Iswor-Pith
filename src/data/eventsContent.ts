@@ -136,7 +136,7 @@ export const EVENTS_PAGE_CONTENT: EventsPageContent = {
       title: "Sacred Gatherings & Upcoming Observances",
       image: {
         src: "/images/founder/acharya-debdutta.jpg",
-        alt: "Traditional havan ceremony led by Swami Iswarananda Prabhuji at ISWR Foundation",
+        alt: "Traditional havan ceremony led by Swami Iswaranand Prabhuji Maharaj at ISWR Foundation",
         width: 1080,
         height: 1920,
       },
