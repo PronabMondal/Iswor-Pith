@@ -19,7 +19,7 @@ export function Header({ siteName, navItems, ctaItem }: HeaderProps) {
   const { locale } = useLanguage();
   const bundle = getLocalizedBundle(locale);
 
-  const resolvedSiteName = siteName ?? bundle.chrome.siteName;
+  const resolvedSiteName = siteName ?? bundle.chrome.headerBrandName;
   const resolvedNavItems = navItems ?? bundle.primaryNav;
   const resolvedCtaItem = ctaItem ?? bundle.donateNav;
 

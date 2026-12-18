@@ -48,7 +48,7 @@ export function ActivitiesPageClient() {
           key={item.id}
           item={item}
           layoutVariant={INITIATIVE_VARIANTS[index % INITIATIVE_VARIANTS.length] ?? "split"}
-          reverseLayout={index === 3}
+          reverseLayout={index === 0 || index === 3}
           alternateBackground={index % 2 === 1}
         />
       ))}

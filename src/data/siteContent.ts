@@ -26,6 +26,7 @@ export interface HeroContentConfig {
   ctaLabel: string;
   ctaHref: string;
   image: HeroImageConfig;
+  images?: readonly HeroImageConfig[];
 }
 
 export interface IntroContentConfig {
@@ -184,6 +185,18 @@ export const LANDING_HERO_IMAGE: HeroImageConfig = {
   height: 600,
 };
 
+export const LANDING_HERO_SECOND_IMAGE: HeroImageConfig = {
+  src: "/images/banners/hero-ramakrishna-v2.jpg",
+  alt: "Sri Ramakrishna Paramahamsa seated in serene meditation beside carved temple pillars",
+  width: 1920,
+  height: 836,
+};
+
+export const LANDING_HERO_IMAGES: readonly HeroImageConfig[] = [
+  LANDING_HERO_IMAGE,
+  LANDING_HERO_SECOND_IMAGE,
+] as const;
+
 export const HOME_SECTIONS: HomeSectionsContent = {
   hero: {
     id: "hero",
@@ -194,6 +207,7 @@ export const HOME_SECTIONS: HomeSectionsContent = {
     ctaLabel: "Explore Our Vision",
     ctaHref: "/about-us",
     image: LANDING_HERO_IMAGE,
+    images: LANDING_HERO_IMAGES,
   },
 
   intro: {

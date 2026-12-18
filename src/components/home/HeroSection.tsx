@@ -1,7 +1,13 @@
+"use client";
+
 import Image from "next/image";
+import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import type { HeroImageConfig } from "@/data/siteContent";
+import { cn } from "@/lib/utils";
+
+const HERO_CAROUSEL_INTERVAL_MS = 5000;
 
 export interface HeroSectionProps {
   id?: string;
@@ -11,6 +17,7 @@ export interface HeroSectionProps {
   ctaLabel?: string;
   ctaHref?: string;
   image: HeroImageConfig;
+  images?: readonly HeroImageConfig[];
 }
 
 export function HeroSection({
@@ -21,14 +28,36 @@ export function HeroSection({
   ctaLabel,
   ctaHref,
   image,
+  images,
 }: HeroSectionProps) {
+  const slides = images && images.length > 0 ? images : [image];
+  const hasCarousel = slides.length > 1;
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  useEffect(() => {
+    if (!hasCarousel) {
+      return;
+    }
+
+    const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (motionQuery.matches) {
+      return;
+    }
+
+    const timer = window.setInterval(() => {
+      setActiveIndex((current) => (current + 1) % slides.length);
+    }, HERO_CAROUSEL_INTERVAL_MS);
+
+    return () => window.clearInterval(timer);
+  }, [hasCarousel, slides.length]);
+
   return (
     <section
       id={id}
       className="relative overflow-x-clip border-b border-border-subtle bg-bg-primary lg:flex lg:min-h-[600px] lg:items-center xl:min-h-[640px]"
     >
       {/* Text column (stacks above image on mobile/tablet, anchors left over white fade on desktop) */}
-      <Container className="relative z-10 py-10 sm:py-14 lg:py-24">
+      <Container className="relative z-20 py-10 sm:py-14 lg:py-24">
         <div className="max-w-lg space-y-5 lg:max-w-md xl:max-w-xl lg:space-y-6 animate-[fade-up_600ms_ease-out_both] motion-reduce:animate-none">
           {label ? (
             <div className="flex items-center gap-3">
@@ -66,20 +95,39 @@ export function HeroSection({
         </div>
       </Container>
 
-      {/* Hero banner image (right-top anchored crop on mobile/tablet, full-bleed on lg+) */}
-      <div className="relative aspect-[4/3] w-full overflow-hidden border-t border-border-subtle sm:aspect-[16/10] lg:absolute lg:inset-0 lg:aspect-auto lg:border-t-0">
-        <Image
-          src={image.src}
-          alt={image.alt}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-right-top animate-[fade-in_700ms_ease-out_both] motion-reduce:animate-none"
-        />
-        {/* Seamless warm-ivory left edge blend on desktop so text sits cleanly on #FFFEFA */}
+      {/* Hero banner stage: left side locked to warm ivory, right visual blends cleanly on loop */}
+      <div className="relative z-0 aspect-[4/3] w-full overflow-hidden border-t border-border-subtle bg-bg-primary sm:aspect-[16/10] lg:absolute lg:inset-0 lg:aspect-auto lg:border-t-0">
+        {slides.map((slide, index) => {
+          const isBaseSlide = index === 0;
+          const isActive = index === activeIndex;
+
+          return (
+            <Image
+              key={slide.src}
+              src={slide.src}
+              alt={slide.alt}
+              fill
+              priority
+              loading="eager"
+              sizes="100vw"
+              aria-hidden={!isActive}
+              className={cn(
+                "object-cover object-right-top will-change-[opacity]",
+                isBaseSlide
+                  ? "z-0 opacity-100 animate-[fade-in_700ms_ease-out_both] motion-reduce:animate-none"
+                  : cn(
+                      "z-10 transition-opacity duration-[1500ms] ease-in-out motion-reduce:transition-none",
+                      isActive ? "opacity-100" : "opacity-0 pointer-events-none"
+                    )
+              )}
+            />
+          );
+        })}
+
+        {/* Desktop warm-ivory left edge mask keeps left side rock-solid while only the right side blends */}
         <div
           aria-hidden="true"
-          className="pointer-events-none hidden lg:block absolute inset-0 bg-gradient-to-r from-bg-primary via-bg-primary/90 via-32% to-transparent to-54%"
+          className="pointer-events-none hidden lg:block absolute inset-0 z-20 bg-gradient-to-r from-bg-primary via-bg-primary/92 via-34% to-transparent to-54%"
         />
       </div>
     </section>

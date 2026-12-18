@@ -89,7 +89,7 @@ export const ABOUT_PAGE_CONTENT: AboutPageContent = {
     ctaHref: "#about-foundation",
     image: {
       src: "/images/banners/about-hero-banner.jpg",
-      alt: "Founder-Chairman Swami Iswarananda Prabhuji in golden sunlight offering green fodder to cows at a goshala",
+      alt: "Founder-Chairman Swami Iswaranand Prabhuji Maharaj in golden sunlight offering green fodder to cows at a goshala",
       width: 1920,
       height: 836,
     },
@@ -131,18 +131,18 @@ export const ABOUT_PAGE_CONTENT: AboutPageContent = {
     id: "founder",
     eyebrow: "02. THE FOUNDER-CHAIRMAN",
     title: "Meet Our Founder-Chairman",
-    name: "Swami Iswarananda Prabhuji",
+    name: "Swami Iswaranand\nPrabhuji Maharaj",
     designation: "Founder-Chairman – ISWOR Foundation",
     image: {
       src: "/images/founder/acharya-debdutta.jpg",
-      alt: "Founder-Chairman Swami Iswarananda Prabhuji in yellow traditional attire with a lotus garland performing sacred havan",
+      alt: "Founder-Chairman Swami Iswaranand Prabhuji Maharaj in yellow traditional attire with a lotus garland performing sacred havan",
       width: 1080,
       height: 1920,
     },
     placeholderNote:
-      "Portrait placeholder — Swami Iswarananda Prabhuji (public/images/founder/)",
+      "Portrait placeholder — Swami Iswaranand Prabhuji Maharaj (public/images/founder/)",
     bioParagraphs: [
-      "With over 28 years of experience in Vedic Astrology, Numerology, and Vastu Shastra, Swami Iswarananda Prabhuji is a Kolkata-based spiritual practitioner dedicated to sharing the knowledge and wisdom of traditional Indian sciences.",
+      "With over 28 years of experience in Vedic Astrology, Numerology, and Vastu Shastra, Swami Iswaranand Prabhuji Maharaj is a Kolkata-based spiritual practitioner dedicated to sharing the knowledge and wisdom of traditional Indian sciences.",
       "His journey is deeply rooted in the study and practice of ancient spiritual disciplines, including Vedic Astrology (Jyotish Shastra), Kundali Analysis, Horoscope Matching, Lal Kitab, Numerology, Name Analysis, and Vastu Shastra.",
       "Over the years, his areas of practice have focused on understanding the traditional interpretations of planetary positions, numerical influences, and spatial harmony to provide individuals with guidance on different aspects of life.",
     ],
@@ -174,7 +174,7 @@ export const ABOUT_PAGE_CONTENT: AboutPageContent = {
       },
     ],
     closingParagraphs: [
-      "Standing at the meeting point of Sri Ramakrishna's timeless message and the demands of a modern, connected world, Swami Iswarananda Prabhuji works to articulate eternal spiritual wisdom in a clear contemporary language.",
+      "Standing at the meeting point of Sri Ramakrishna's timeless message and the demands of a modern, connected world, Swami Iswaranand Prabhuji Maharaj works to articulate eternal spiritual wisdom in a clear contemporary language.",
       "As Founder-Chairman of ISWOR Foundation, his vision is to protect doctrinal clarity, build a Dharma-aligned community, and shape ISWOR into an enduring sanctuary where silence, love, and wisdom become lived reality.",
     ],
   },
