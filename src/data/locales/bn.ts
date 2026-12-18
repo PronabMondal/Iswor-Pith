@@ -1,5 +1,6 @@
 import { ABOUT_PAGE_CONTENT } from "@/data/aboutContent";
 import { ACTIVITIES_PAGE_CONTENT } from "@/data/activitiesContent";
+import { EVENTS_PAGE_CONTENT } from "@/data/eventsContent";
 import type { LocalizedBundle } from "@/data/i18nTypes";
 import { HOME_SECTIONS } from "@/data/siteContent";
 
@@ -344,6 +345,103 @@ export const BN_TRANSLATIONS: LocalizedBundle = {
       primaryCtaLabel: "যুক্ত হোন",
       secondaryCtaLabel: "যোগাযোগ করুন",
     },
+  },
+
+  events: {
+    intro: {
+      ...EVENTS_PAGE_CONTENT.intro,
+      label: "অনুষ্ঠান ও অভিজ্ঞতা",
+      title: "আপনার পরবর্তী অর্থবহ অভিজ্ঞতা খুঁজে নিন।",
+      description:
+        "আধ্যাত্মিক সমাবেশ, ধ্যান, প্রজ্ঞা এবং অর্থবহ অভিজ্ঞতার মাধ্যমে সংযুক্ত হওয়ার সুযোগ আবিষ্কার করুন।",
+      exploreCtaLabel: "অনুষ্ঠান দেখুন",
+      calendarLinkLabel: "ক্যালেন্ডার দেখুন",
+      featuredLabel: "বিশেষ আয়োজন",
+      viewEventLabel: "অনুষ্ঠান দেখুন",
+      fallbackSpotlight: {
+        ...EVENTS_PAGE_CONTENT.intro.fallbackSpotlight,
+        categoryLabel: "ভক্তি ও সৎসঙ্গ",
+        title: "পবিত্র সমাবেশ ও আসন্ন অনুষ্ঠান",
+        viewLabel: "অনুষ্ঠান দেখুন",
+      },
+    },
+    filters: {
+      ...EVENTS_PAGE_CONTENT.filters,
+      eyebrow: "অভিজ্ঞতার ধরন",
+      title: "অভিজ্ঞতা অনুযায়ী অন্বেষণ করুন",
+      categories: [
+        { id: "all", label: "সকল অভিজ্ঞতা" },
+        { id: "meditation-retreats", label: "ধ্যান ও সাধনা শিবির" },
+        { id: "bhakti-satsang", label: "ভক্তি ও সৎসঙ্গ" },
+        { id: "wisdom-discourses", label: "প্রজ্ঞা ও প্রবচন" },
+        { id: "seva-community", label: "সেবা ও সমাজ" },
+        { id: "youth-leadership", label: "যুবসমাজ ও নেতৃত্ব" },
+        { id: "learning-workshops", label: "শিক্ষা ও কর্মশালা" },
+      ],
+    },
+    upcoming: {
+      ...EVENTS_PAGE_CONTENT.upcoming,
+      eyebrow: "সময়সূচি ও সমাবেশ",
+      title: "আসন্ন অনুষ্ঠান",
+      subtitle:
+        "যাচাইকৃত আধ্যাত্মিক সমাবেশ, সাধনা শিবির, প্রবচন এবং সামাজিক উদ্যোগ।",
+      registerLabel: "নিবন্ধন করুন",
+      emptyTitle: "আসন্ন অনুষ্ঠানের ঘোষণা শীঘ্রই প্রকাশ করা হবে",
+      emptyMessage:
+        "বর্তমানে কোনো আসন্ন অনুষ্ঠান বা ঘোষণা নির্ধারিত নেই। তারিখ নিশ্চিত হলে এখানে সময়সূচি, অংশগ্রহণের মাধ্যম এবং নিবন্ধনের বিবরণ প্রকাশ করা হবে।",
+      emptyCategoryMessage:
+        "এই অভিজ্ঞতার বিভাগে বর্তমানে কোনো আসন্ন অনুষ্ঠান নির্ধারিত নেই।",
+      resetFilterLabel: "সকল অভিজ্ঞতা দেখুন",
+      notifyCtaLabel: "অনুষ্ঠানের তথ্য জানুন",
+      contactCtaLabel: "যোগাযোগ করুন",
+    },
+    calendar: {
+      ...EVENTS_PAGE_CONTENT.calendar,
+      eyebrow: "মাসিক বিবরণ",
+      title: "অনুষ্ঠান ক্যালেন্ডার",
+      subtitle:
+        "প্রকাশিত হওয়ার সাথে সাথে নিশ্চিত উৎসব ও সমাবেশের তারিখ দেখতে আগামী মাসগুলো দেখুন।",
+      previousMonthLabel: "পূর্ববর্তী মাস",
+      nextMonthLabel: "পরবর্তী মাস",
+      weekdayLabels: ["রবি", "সোম", "মঙ্গল", "বুধ", "বৃহঃ", "শুক্র", "শনি"],
+      monthNames: [
+        "জানুয়ারি",
+        "ফেব্রুয়ারি",
+        "মার্চ",
+        "এপ্রিল",
+        "মে",
+        "জুন",
+        "জুলাই",
+        "আগস্ট",
+        "সেপ্টেম্বর",
+        "অক্টোবর",
+        "নভেম্বর",
+        "ডিসেম্বর",
+      ],
+      emptyMonthMessage: "এই মাসের জন্য এখনো কোনো নিশ্চিত অনুষ্ঠান নির্ধারিত নেই।",
+      scheduledLabel: "নির্ধারিত অনুষ্ঠান",
+    },
+    modal: {
+      ...EVENTS_PAGE_CONTENT.modal,
+      titlePrefix: "নিবন্ধন:",
+      notifyTitle: "আসন্ন অনুষ্ঠানের আপডেট অনুরোধ করুন",
+      subtitle:
+        "নতুন সমাবেশ নির্ধারিত হলে নিশ্চিতকরণ বা বিজ্ঞপ্তি পেতে নিচে আপনার তথ্য শেয়ার করুন।",
+      fullNameLabel: "পূর্ণ নাম",
+      emailLabel: "ইমেইল ঠিকানা",
+      phoneLabel: "ফোন নম্বর (ঐচ্ছিক)",
+      modeLabel: "পছন্দের অংশগ্রহণের মাধ্যম",
+      modeOptions: ["সরাসরি (In-Person)", "অনলাইন", "যেকোনো একটি"],
+      notesLabel: "প্রশ্ন বা মন্তব্য (ঐচ্ছিক)",
+      submitLabel: "অনুরোধ জমা দিন",
+      cancelLabel: "বাতিল করুন",
+      closeAriaLabel: "নিবন্ধন ডায়ালগ বন্ধ করুন",
+      successTitle: "অনুরোধ গৃহীত হয়েছে",
+      successMessage:
+        "আপনার আগ্রহের জন্য ধন্যবাদ। সময়সূচি প্রকাশিত হলে আমাদের দল আপনাকে নিশ্চিত তথ্য পাঠাবে।",
+      doneLabel: "সম্পন্ন",
+    },
+    items: [],
   },
 
   subpages: {

@@ -1,5 +1,6 @@
 import { ABOUT_PAGE_CONTENT } from "@/data/aboutContent";
 import { ACTIVITIES_PAGE_CONTENT } from "@/data/activitiesContent";
+import { EVENTS_PAGE_CONTENT } from "@/data/eventsContent";
 import type { LocalizedBundle } from "@/data/i18nTypes";
 import { HOME_SECTIONS } from "@/data/siteContent";
 
@@ -344,6 +345,103 @@ export const HI_TRANSLATIONS: LocalizedBundle = {
       primaryCtaLabel: "जुड़ें",
       secondaryCtaLabel: "संपर्क करें",
     },
+  },
+
+  events: {
+    intro: {
+      ...EVENTS_PAGE_CONTENT.intro,
+      label: "कार्यक्रम एवं अनुभव",
+      title: "अपना अगला सार्थक अनुभव खोजें।",
+      description:
+        "आध्यात्मिक समागम, ध्यान, प्रज्ञा और सार्थक अनुभवों के माध्यम से जुड़ने के अवसरों को जानें।",
+      exploreCtaLabel: "कार्यक्रम देखें",
+      calendarLinkLabel: "कैलेंडर देखें",
+      featuredLabel: "प्रमुख आयोजन",
+      viewEventLabel: "कार्यक्रम देखें",
+      fallbackSpotlight: {
+        ...EVENTS_PAGE_CONTENT.intro.fallbackSpotlight,
+        categoryLabel: "भक्ति एवं सत्संग",
+        title: "पावन समागम एवं आगामी अनुष्ठान",
+        viewLabel: "कार्यक्रम देखें",
+      },
+    },
+    filters: {
+      ...EVENTS_PAGE_CONTENT.filters,
+      eyebrow: "अनुभव श्रेणियाँ",
+      title: "अनुभव के अनुसार खोजें",
+      categories: [
+        { id: "all", label: "सभी अनुभव" },
+        { id: "meditation-retreats", label: "ध्यान एवं साधना शिविर" },
+        { id: "bhakti-satsang", label: "भक्ति एवं सत्संग" },
+        { id: "wisdom-discourses", label: "प्रज्ञा एवं प्रवचन" },
+        { id: "seva-community", label: "सेवा एवं समाज" },
+        { id: "youth-leadership", label: "युवा एवं नेतृत्व" },
+        { id: "learning-workshops", label: "अध्ययन एवं कार्यशालाएँ" },
+      ],
+    },
+    upcoming: {
+      ...EVENTS_PAGE_CONTENT.upcoming,
+      eyebrow: "समय-सारणी एवं समागम",
+      title: "आगामी कार्यक्रम",
+      subtitle:
+        "प्रमाणित आध्यात्मिक समागम, साधना शिविर, प्रवचन और सामुदायिक पहल।",
+      registerLabel: "पंजीकरण करें",
+      emptyTitle: "आगामी कार्यक्रमों की घोषणा शीघ्र की जाएगी",
+      emptyMessage:
+        "वर्तमान में कोई आगामी कार्यक्रम या सूचना निर्धारित नहीं है। तिथियाँ तय होने पर यहाँ प्रमाणित विवरण, सहभागिता माध्यम और पंजीकरण जानकारी प्रकाशित की जाएगी।",
+      emptyCategoryMessage:
+        "इस अनुभव श्रेणी में वर्तमान में कोई आगामी कार्यक्रम निर्धारित नहीं है।",
+      resetFilterLabel: "सभी अनुभव देखें",
+      notifyCtaLabel: "कार्यक्रम सूचना प्राप्त करें",
+      contactCtaLabel: "संपर्क करें",
+    },
+    calendar: {
+      ...EVENTS_PAGE_CONTENT.calendar,
+      eyebrow: "मासिक विवरण",
+      title: "कार्यक्रम कैलेंडर",
+      subtitle:
+        "प्रकाशित होने पर प्रमाणित उत्सवों और समागम तिथियों को देखने के लिए आगामी माह देखें।",
+      previousMonthLabel: "पिछला माह",
+      nextMonthLabel: "अगला माह",
+      weekdayLabels: ["रवि", "सोम", "मंगल", "बुध", "गुरु", "शुक्र", "शनि"],
+      monthNames: [
+        "जनवरी",
+        "फ़रवरी",
+        "मार्च",
+        "अप्रैल",
+        "मई",
+        "जून",
+        "जुलाई",
+        "अगस्त",
+        "सितंबर",
+        "अक्टूबर",
+        "नवंबर",
+        "दिसंबर",
+      ],
+      emptyMonthMessage: "इस माह के लिए अभी तक कोई प्रमाणित कार्यक्रम निर्धारित नहीं है।",
+      scheduledLabel: "निर्धारित कार्यक्रम",
+    },
+    modal: {
+      ...EVENTS_PAGE_CONTENT.modal,
+      titlePrefix: "पंजीकरण:",
+      notifyTitle: "आगामी कार्यक्रमों की सूचना प्राप्त करें",
+      subtitle:
+        "नए समागम निर्धारित होने पर पुष्टि या सूचना प्राप्त करने के लिए नीचे अपना विवरण साझा करें।",
+      fullNameLabel: "पूरा नाम",
+      emailLabel: "ईमेल पता",
+      phoneLabel: "फ़ोन नंबर (वैकल्पिक)",
+      modeLabel: "पसंदीदा सहभागिता माध्यम",
+      modeOptions: ["प्रत्यक्ष (In-Person)", "ऑनलाइन", "कोई भी"],
+      notesLabel: "प्रश्न या टिप्पणी (वैकल्पिक)",
+      submitLabel: "अनुरोध सबमिट करें",
+      cancelLabel: "रद्द करें",
+      closeAriaLabel: "पंजीकरण संवाद बंद करें",
+      successTitle: "अनुरोध दर्ज किया गया",
+      successMessage:
+        "आपकी रुचि के लिए धन्यवाद। कार्यक्रम की तिथियाँ प्रकाशित होने पर हमारी टीम आपसे प्रमाणित विवरण साझा करेगी।",
+      doneLabel: "पूर्ण",
+    },
+    items: [],
   },
 
   subpages: {
