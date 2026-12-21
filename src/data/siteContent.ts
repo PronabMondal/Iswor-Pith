@@ -186,7 +186,7 @@ export const LANDING_HERO_IMAGE: HeroImageConfig = {
 };
 
 export const LANDING_HERO_SECOND_IMAGE: HeroImageConfig = {
-  src: "/images/banners/hero-ramakrishna-v2.jpg",
+  src: "/images/banners/hero-ramakrishna-v3.jpg",
   alt: "Sri Ramakrishna Paramahamsa seated in serene meditation beside carved temple pillars",
   width: 1920,
   height: 836,
