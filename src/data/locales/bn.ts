@@ -1,6 +1,7 @@
 import { ABOUT_PAGE_CONTENT } from "@/data/aboutContent";
 import { ACTIVITIES_PAGE_CONTENT } from "@/data/activitiesContent";
 import { EVENTS_PAGE_CONTENT } from "@/data/eventsContent";
+import { MEDIA_DARSHAN_CONTENT } from "@/data/mediaDarshanContent";
 import type { LocalizedBundle } from "@/data/i18nTypes";
 import { HOME_SECTIONS } from "@/data/siteContent";
 
@@ -453,6 +454,184 @@ export const BN_TRANSLATIONS: LocalizedBundle = {
       doneLabel: "সম্পন্ন",
     },
     items: [],
+  },
+
+  mediaDarshan: {
+    overview: {
+      ...MEDIA_DARSHAN_CONTENT.overview,
+      eyebrow: "ঈশ্বর ফাউন্ডেশন",
+      title: "মিডিয়া ও দর্শন",
+      subtitle:
+        "আমাদের দৈনন্দিন পূজা, আধ্যাত্মিক মুহূর্ত ও দিব্য অভিজ্ঞতার সাথে যুক্ত থাকুন।",
+      cards: [
+        {
+          ...MEDIA_DARSHAN_CONTENT.overview.cards[0]!,
+          title: "দৈনিক পূজার সময়সূচী",
+          description:
+            "আমাদের দৈনিক উপাসনার সময়, আচার-অনুষ্ঠান ও প্রার্থনার সময়সূচী জানুন।",
+          ctaLabel: "আরও জানুন",
+        },
+        {
+          ...MEDIA_DARSHAN_CONTENT.overview.cards[1]!,
+          title: "লাইভ দর্শন",
+          description:
+            "আশ্রম থেকে সরাসরি প্রার্থনা, পূজা ও আধ্যাত্মিক মুহূর্ত অনুভব করুন।",
+          ctaLabel: "সরাসরি দেখুন",
+        },
+        {
+          ...MEDIA_DARSHAN_CONTENT.overview.cards[2]!,
+          title: "আজকের দর্শন",
+          description:
+            "আলোকচিত্র ও আধ্যাত্মিক বাণীর মাধ্যমে প্রতিদিন দিব্য দর্শন লাভ করুন।",
+          ctaLabel: "দর্শন দেখুন",
+        },
+        {
+          ...MEDIA_DARSHAN_CONTENT.overview.cards[3]!,
+          title: "ফটো গ্যালারি",
+          description:
+            "আধ্যাত্মিক সমাবেশ, পূজা-অনুষ্ঠান ও আশ্রম জীবনের আলোকচিত্র দেখুন।",
+          ctaLabel: "গ্যালারি দেখুন",
+        },
+      ],
+    },
+    dailyPuja: {
+      ...MEDIA_DARSHAN_CONTENT.dailyPuja,
+      eyebrow: "দৈনিক উপাসনা ও প্রার্থনা",
+      title: "দৈনিক পূজার সময়সূচী",
+      subheading: "দৈনিক উপাসনা ও প্রার্থনা",
+      description:
+        "আমাদের আশ্রমে প্রতিদিন সম্পাদিত আচার-অনুষ্ঠান ও পবিত্র পূজা সম্পর্কে জানুন।",
+      activitiesHeading: "দৈনিক অনুষ্ঠান",
+      activities: ["প্রভাত পূজা", "ভোগ নিবেদন", "সন্ধ্যারতি", "বিশেষ প্রার্থনা"],
+      ctaLabel: "সময়সূচী দেখুন",
+      closeScheduleLabel: "সময়সূচী লুকান",
+      scheduleNoticeTitle: "নিশ্চিত উপাসনার সময়সূচী",
+      scheduleNoticeEmpty:
+        "দৈনিক পূজার নিশ্চিত সময়সূচী এখনো অনলাইনে প্রকাশিত হয়নি। দর্শনের আগে বর্তমান সময়ের জন্য অনুগ্রহ করে যোগাযোগ পাতার মাধ্যমে আমাদের সাথে যোগাযোগ করুন।",
+    },
+    liveDarshan: {
+      ...MEDIA_DARSHAN_CONTENT.liveDarshan,
+      eyebrow: "দিব্য সান্নিধ্য অনুভব করুন",
+      title: "লাইভ দর্শন",
+      subheading: "দিব্য সান্নিধ্য অনুভব করুন",
+      description:
+        "দৈনিক পূজা ও আধ্যাত্মিক অনুষ্ঠানের সরাসরি সম্প্রচারের মাধ্যমে আশ্রমের সাথে যুক্ত হোন।",
+      includesHeading: "সরাসরি সম্প্রচার",
+      includes: ["লাইভ পূজা", "লাইভ আরতি", "আধ্যাত্মিক অনুষ্ঠান"],
+      ctaLabel: "সরাসরি দেখুন",
+      liveBadgeLabel: "সরাসরি",
+      offlineBadgeLabel: "সম্প্রচার বর্তমানে বন্ধ",
+      offlineTitle: "বর্তমানে কোনো সরাসরি সম্প্রচার চলছে না",
+      offlineDescription:
+        "এই মুহূর্তে কোনো যাচাইকৃত লাইভ সম্প্রচার সক্রিয় নেই। পূজা, আরতি বা আধ্যাত্মিক অনুষ্ঠান শুরু হলে এখানে সরাসরি প্লেয়ার প্রদর্শিত হবে।",
+      offlineActionLabel: "ফটো গ্যালারি দেখুন",
+      fullscreenLabel: "পূর্ণ স্ক্রিন",
+      exitFullscreenLabel: "পূর্ণ স্ক্রিন বন্ধ করুন",
+      upcomingHeading: "আসন্ন নিশ্চিত সম্প্রচার",
+      upcomingEmptyMessage:
+        "এই মুহূর্তে কোনো আসন্ন লাইভ সম্প্রচারের সময় নিশ্চিত হয়নি।",
+      recordedHeading: "সংরক্ষিত দর্শন ও অনুষ্ঠান",
+      recordedEmptyMessage:
+        "যাচাইকৃত ভিডিও প্রকাশিত হলে সেগুলো এখানে প্রদর্শিত হবে।",
+    },
+    todaysDarshan: {
+      ...MEDIA_DARSHAN_CONTENT.todaysDarshan,
+      eyebrow: "দিব্য আশীর্বাদের এক মুহূর্ত",
+      title: "আজকের দর্শন",
+      subheading: "দিব্য আশীর্বাদের এক মুহূর্ত",
+      description:
+        "শান্তি ও প্রজ্ঞার বাণীসহ আরাধ্য দেবতা বা আধ্যাত্মিক গুরুর দিব্য দর্শনে প্রতিটি দিন শুরু করুন।",
+      includesHeading: "মূল বৈশিষ্ট্য",
+      includes: [
+        "দৈনিক দর্শনের আলোকচিত্র",
+        "আধ্যাত্মিক বাণী",
+        "পূর্ববর্তী দর্শনের সংগ্রহশালা",
+      ],
+      ctaLabel: "আজকের দর্শন দেখুন",
+      previousLabel: "পূর্ববর্তী",
+      nextLabel: "পরবর্তী",
+      archiveToggleLabel: "সংগ্রহশালা দেখুন",
+      hideArchiveLabel: "সংগ্রহশালা লুকান",
+      shareLabel: "শেয়ার করুন",
+      copiedLabel: "লিংক কপি হয়েছে",
+      emptyTitle: "দৈনিক দর্শন প্রকাশের অপেক্ষায়",
+      emptyMessage:
+        "তারিখসহ কোনো দৈনিক দর্শনের আলোকচিত্র বা বাণী এখনো প্রকাশিত হয়নি। যাচাইকৃত দৈনিক দর্শন আপলোড করা হলে তা এখানে প্রদর্শিত হবে।",
+    },
+    photoGallery: {
+      ...MEDIA_DARSHAN_CONTENT.photoGallery,
+      eyebrow: "ভক্তি ও বিশ্বাসের স্মৃতি",
+      title: "ফটো গ্যালারি",
+      subheading: "ভক্তি ও বিশ্বাসের স্মৃতি",
+      description:
+        "আশ্রমের আধ্যাত্মিক যাত্রা, পবিত্র উৎসব ও অর্থবহ মুহূর্তগুলো ধারণ করা আমাদের আলোকচিত্র সংগ্রহ দেখুন।",
+      categoriesHeading: "গ্যালারি বিভাগ",
+      categories: [
+        { id: "all", label: "সব ছবি" },
+        { id: "puja-rituals", label: "পূজা ও আচার" },
+        { id: "spiritual-gatherings", label: "আধ্যাত্মিক সমাবেশ" },
+        { id: "ashram-moments", label: "আশ্রম মুহূর্ত" },
+        { id: "special-occasions", label: "বিশেষ অনুষ্ঠান" },
+      ],
+      ctaLabel: "গ্যালারি দেখুন",
+      emptyCategoryMessage:
+        "এই বিভাগের যাচাইকৃত আলোকচিত্র এখনো প্রকাশিত হয়নি। অনুষ্ঠান আয়োজনের পর নতুন ছবি যুক্ত করা হবে।",
+      viewAllLabel: "সব ছবি দেখুন",
+      shareLabel: "শেয়ার করুন",
+      copiedLabel: "লিংক কপি হয়েছে",
+      downloadLabel: "ডাউনলোড",
+      closeLabel: "বন্ধ করুন",
+      prevLabel: "পূর্ববর্তী",
+      nextLabel: "পরবর্তী",
+    },
+    dailyWisdom: {
+      ...MEDIA_DARSHAN_CONTENT.dailyWisdom,
+      eyebrow: "আত্মাকে অনুপ্রাণিত করা বাণী",
+      title: "দৈনিক আধ্যাত্মিক প্রজ্ঞা",
+      subheading: "আত্মাকে অনুপ্রাণিত করা বাণী",
+      description:
+        "শান্তি, ভক্তি ও অন্তরের রূপান্তরকে উৎসাহিত করে এমন অর্থবহ আধ্যাত্মিক চিন্তা ও চিরন্তন প্রজ্ঞার সন্ধান করুন।",
+      includesHeading: "অন্তর্ভুক্ত বিষয়",
+      includes: [
+        "দৈনিক আধ্যাত্মিক চিন্তা",
+        "সংক্ষিপ্ত আধ্যাত্মিক প্রতিফলন",
+        "শাস্ত্র ও আধ্যাত্মিক শিক্ষার প্রজ্ঞা",
+        "পূর্ববর্তী বাণীর সংগ্রহশালা",
+      ],
+      archiveHeading: "পূর্ববর্তী বাণীর সংগ্রহশালা",
+      archiveEmptyMessage:
+        "অতিরিক্ত তারিখসহ প্রতিফলন ও যাচাইকৃত বাণী প্রকাশিত হলে এখানে সংরক্ষিত থাকবে।",
+      shareLabel: "বাণী শেয়ার করুন",
+      copiedLabel: "কপি হয়েছে",
+    },
+    virtualAshram: {
+      ...MEDIA_DARSHAN_CONTENT.virtualAshram,
+      eyebrow: "আমাদের আধ্যাত্মিক পরিবেশ দেখুন",
+      title: "ভার্চুয়ালি আশ্রম অনুভব করুন",
+      subheading: "আমাদের আধ্যাত্মিক পরিবেশ দেখুন",
+      description:
+        "আলোকচিত্র ও ভিডিওর মাধ্যমে আমাদের আশ্রমের শান্তিপূর্ণ পরিবেশ, পবিত্র স্থান ও আধ্যাত্মিক আবহকে আরও কাছ থেকে দেখুন।",
+      includesHeading: "প্রধান আকর্ষণ",
+      includes: [
+        "আশ্রম ফটো ট্যুর",
+        "ভিডিও ট্যুর",
+        "আধ্যাত্মিক পরিবেশ",
+        "পবিত্র স্থান",
+      ],
+      ctaLabel: "আশ্রম ঘুরে দেখুন",
+      mediaStatusLabel: "ফটো ট্যুর উপলব্ধ",
+      mediaStatusNote:
+        "ভিডিও ট্যুর ও ৩৬০-ডিগ্রি প্যানোরামা এখনো উপলব্ধ নয়। নিচের ইন্টারেক্টিভ ফটো ট্যুরে আমাদের বর্তমান আলোকচিত্রগুলো দেখুন।",
+      tourModalTitle: "ফাউন্ডেশন ফটো ট্যুর",
+    },
+    cta: {
+      ...MEDIA_DARSHAN_CONTENT.cta,
+      title: "ঈশ্বর-এর সাথে যুক্ত থাকুন",
+      description:
+        "আপনার আধ্যাত্মিক যাত্রা অব্যাহত রাখুন। আমাদের কার্যক্রম সম্পর্কে জানুন, আসন্ন অনুষ্ঠানে যুক্ত হোন এবং শান্তি, ভক্তি ও প্রজ্ঞার শিক্ষার সাথে থাকুন।",
+      primaryCtaLabel: "আমাদের কার্যক্রম দেখুন",
+      secondaryCtaLabel: "যোগাযোগ করুন",
+    },
   },
 
   subpages: {
