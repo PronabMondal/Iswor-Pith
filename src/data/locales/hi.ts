@@ -1,6 +1,8 @@
 import { ABOUT_PAGE_CONTENT } from "@/data/aboutContent";
 import { ACTIVITIES_PAGE_CONTENT } from "@/data/activitiesContent";
+import { CONTACT_PAGE_CONTENT } from "@/data/contactContent";
 import { EVENTS_PAGE_CONTENT } from "@/data/eventsContent";
+import { MEDIA_DARSHAN_CONTENT } from "@/data/mediaDarshanContent";
 import type { LocalizedBundle } from "@/data/i18nTypes";
 import { HOME_SECTIONS } from "@/data/siteContent";
 
@@ -453,6 +455,278 @@ export const HI_TRANSLATIONS: LocalizedBundle = {
       doneLabel: "पूर्ण",
     },
     items: [],
+  },
+
+  mediaDarshan: {
+    overview: {
+      ...MEDIA_DARSHAN_CONTENT.overview,
+      eyebrow: "ईश्वर फाउंडेशन",
+      title: "मीडिया एवं दर्शन",
+      subtitle:
+        "हमारी दैनिक पूजा, आध्यात्मिक क्षणों और दिव्य अनुभवों से जुड़े रहें।",
+      cards: [
+        {
+          ...MEDIA_DARSHAN_CONTENT.overview.cards[0]!,
+          title: "दैनिक पूजा समय-सारिणी",
+          description:
+            "हमारे दैनिक पूजन समय, अनुष्ठानों और प्रार्थना कार्यक्रम के बारे में जानें।",
+          ctaLabel: "और जानें",
+        },
+        {
+          ...MEDIA_DARSHAN_CONTENT.overview.cards[1]!,
+          title: "लाइव दर्शन",
+          description:
+            "आश्रम से सीधी प्रार्थना, पूजा और आध्यात्मिक क्षणों का अनुभव करें।",
+          ctaLabel: "लाइव देखें",
+        },
+        {
+          ...MEDIA_DARSHAN_CONTENT.overview.cards[2]!,
+          title: "आज का दर्शन",
+          description:
+            "छायाचित्रों और आध्यात्मिक संदेशों के माध्यम से प्रतिदिन दिव्य दर्शन प्राप्त करें।",
+          ctaLabel: "दर्शन देखें",
+        },
+        {
+          ...MEDIA_DARSHAN_CONTENT.overview.cards[3]!,
+          title: "फ़ोटो गैलरी",
+          description:
+            "आध्यात्मिक समागमों, अनुष्ठानों और आश्रम जीवन के छायाचित्र देखें।",
+          ctaLabel: "गैलरी देखें",
+        },
+      ],
+    },
+    dailyPuja: {
+      ...MEDIA_DARSHAN_CONTENT.dailyPuja,
+      eyebrow: "दैनिक पूजा एवं प्रार्थना",
+      title: "दैनिक पूजा समय-सारिणी",
+      subheading: "दैनिक पूजा एवं प्रार्थना",
+      description:
+        "हमारे आश्रम में प्रतिदिन किए जाने वाले अनुष्ठानों और पावन पूजनों के बारे में जानें।",
+      activitiesHeading: "दैनिक अनुष्ठान",
+      activities: ["प्रातः पूजा", "भोग अर्पण", "संध्या आरती", "विशेष प्रार्थना"],
+      ctaLabel: "समय-सारिणी देखें",
+      closeScheduleLabel: "समय-सारिणी छिपाएँ",
+      scheduleNoticeTitle: "पुष्ट पूजा समय",
+      scheduleNoticeEmpty:
+        "दैनिक पूजा का पुष्ट समय अभी ऑनलाइन प्रकाशित नहीं किया गया है। दर्शन से पूर्व वर्तमान समय की जानकारी के लिए कृपया संपर्क पृष्ठ से हमसे संपर्क करें।",
+    },
+    liveDarshan: {
+      ...MEDIA_DARSHAN_CONTENT.liveDarshan,
+      eyebrow: "दिव्य सान्निध्य का अनुभव करें",
+      title: "लाइव दर्शन",
+      subheading: "दिव्य सान्निध्य का अनुभव करें",
+      description:
+        "दैनिक पूजा और आध्यात्मिक कार्यक्रमों के सीधे प्रसारण के माध्यम से आश्रम से जुड़ें।",
+      includesHeading: "प्रसारण विवरण",
+      includes: ["लाइव पूजा", "लाइव आरती", "आध्यात्मिक कार्यक्रम"],
+      ctaLabel: "लाइव देखें",
+      liveBadgeLabel: "लाइव",
+      offlineBadgeLabel: "प्रसारण वर्तमान में बंद",
+      offlineTitle: "वर्तमान में कोई लाइव प्रसारण नहीं चल रहा है",
+      offlineDescription:
+        "इस समय कोई सत्यापित लाइव प्रसारण सक्रिय नहीं है। जब पूजा, आरती या आध्यात्मिक कार्यक्रम प्रारंभ होंगे, तो प्रसारण प्लेयर यहाँ दिखाई देगा।",
+      offlineActionLabel: "फ़ोटो गैलरी देखें",
+      fullscreenLabel: "फ़ुलस्क्रीन",
+      exitFullscreenLabel: "फ़ुलस्क्रीन से बाहर निकलें",
+      upcomingHeading: "आगामी पुष्ट सत्र",
+      upcomingEmptyMessage:
+        "इस समय कोई आगामी लाइव प्रसारण सत्र पुष्ट नहीं है।",
+      recordedHeading: "रिकॉर्ड किए गए दर्शन एवं कार्यक्रम",
+      recordedEmptyMessage:
+        "सत्यापित वीडियो प्रकाशित होने पर यहाँ सूचीबद्ध किए जाएँगे।",
+    },
+    todaysDarshan: {
+      ...MEDIA_DARSHAN_CONTENT.todaysDarshan,
+      eyebrow: "दिव्य आशीर्वाद का एक क्षण",
+      title: "आज का दर्शन",
+      subheading: "दिव्य आशीर्वाद का एक क्षण",
+      description:
+        "शांति और प्रज्ञा के संदेश के साथ आराध्य देव या आध्यात्मिक गुरु के दिव्य दर्शन से प्रत्येक दिन का आरंभ करें।",
+      includesHeading: "प्रमुख अंश",
+      includes: [
+        "दैनिक दर्शन छायाचित्र",
+        "आध्यात्मिक संदेश",
+        "पिछले दर्शन का संग्रह",
+      ],
+      ctaLabel: "आज का दर्शन देखें",
+      previousLabel: "पिछला",
+      nextLabel: "अगला",
+      archiveToggleLabel: "संग्रह देखें",
+      hideArchiveLabel: "संग्रह छिपाएँ",
+      shareLabel: "शेयर करें",
+      copiedLabel: "लिंक कॉपी हुआ",
+      emptyTitle: "दैनिक दर्शन प्रकाशन की प्रतीक्षा में",
+      emptyMessage:
+        "तिथि सहित कोई दैनिक दर्शन छायाचित्र या संदेश अभी प्रकाशित नहीं हुआ है। सत्यापित दैनिक दर्शन अपलोड होने पर यहाँ प्रदर्शित किए जाएँगे।",
+    },
+    photoGallery: {
+      ...MEDIA_DARSHAN_CONTENT.photoGallery,
+      eyebrow: "श्रद्धा और भक्ति की स्मृतियाँ",
+      title: "फ़ोटो गैलरी",
+      subheading: "श्रद्धा और भक्ति की स्मृतियाँ",
+      description:
+        "आश्रम की आध्यात्मिक यात्रा, पावन उत्सवों और सार्थक क्षणों को संजोने वाले हमारे छायाचित्र संग्रह को देखें।",
+      categoriesHeading: "गैलरी श्रेणियाँ",
+      categories: [
+        { id: "all", label: "सभी चित्र" },
+        { id: "puja-rituals", label: "पूजा एवं अनुष्ठान" },
+        { id: "spiritual-gatherings", label: "आध्यात्मिक समागम" },
+        { id: "ashram-moments", label: "आश्रम के क्षण" },
+        { id: "special-occasions", label: "विशेष अवसर" },
+      ],
+      ctaLabel: "गैलरी देखें",
+      emptyCategoryMessage:
+        "इस श्रेणी के सत्यापित छायाचित्र अभी प्रकाशित नहीं हुए हैं। कार्यक्रमों के पश्चात नए चित्र जोड़े जाएँगे।",
+      viewAllLabel: "सभी चित्र देखें",
+      shareLabel: "शेयर करें",
+      copiedLabel: "लिंक कॉपी हुआ",
+      downloadLabel: "डाउनलोड",
+      closeLabel: "बंद करें",
+      prevLabel: "पिछला",
+      nextLabel: "अगला",
+    },
+    dailyWisdom: {
+      ...MEDIA_DARSHAN_CONTENT.dailyWisdom,
+      eyebrow: "आत्मा को प्रेरित करने वाले शब्द",
+      title: "दैनिक आध्यात्मिक प्रज्ञा",
+      subheading: "आत्मा को प्रेरित करने वाले शब्द",
+      description:
+        "शांति, भक्ति और आंतरिक रूपांतरण को प्रोत्साहित करने वाले सार्थक आध्यात्मिक विचारों और शाश्वत प्रज्ञा की खोज करें।",
+      includesHeading: "प्रमुख विषय",
+      includes: [
+        "दैनिक आध्यात्मिक विचार",
+        "संक्षिप्त आध्यात्मिक चिंतन",
+        "शास्त्रों एवं आध्यात्मिक शिक्षाओं की प्रज्ञा",
+        "पिछले संदेशों का संग्रह",
+      ],
+      archiveHeading: "पिछले संदेशों का संग्रह",
+      archiveEmptyMessage:
+        "तिथि सहित अतिरिक्त चिंतन और सत्यापित संदेश प्रकाशित होने पर यहाँ संग्रहित किए जाएँगे।",
+      shareLabel: "विचार शेयर करें",
+      copiedLabel: "कॉपी हुआ",
+    },
+    virtualAshram: {
+      ...MEDIA_DARSHAN_CONTENT.virtualAshram,
+      eyebrow: "हमारे आध्यात्मिक वातावरण को देखें",
+      title: "आश्रम का वर्चुअल अनुभव करें",
+      subheading: "हमारे आध्यात्मिक वातावरण को देखें",
+      description:
+        "छायाचित्रों और वीडियो के माध्यम से हमारे आश्रम के शांत वातावरण, पवित्र स्थानों और आध्यात्मिक परिवेश को करीब से देखें।",
+      includesHeading: "मुख्य आकर्षण",
+      includes: [
+        "आश्रम फ़ोटो टूर",
+        "वीडियो टूर",
+        "आध्यात्मिक वातावरण",
+        "पवित्र स्थान",
+      ],
+      ctaLabel: "आश्रम देखें",
+      mediaStatusLabel: "फ़ोटो टूर उपलब्ध",
+      mediaStatusNote:
+        "वीडियो टूर और 360-डिग्री पैनोरमा अभी उपलब्ध नहीं हैं। नीचे दिए गए इंटरैक्टिव फ़ोटो टूर में हमारे वर्तमान छायाचित्र देखें।",
+      tourModalTitle: "फाउंडेशन फ़ोटो टूर",
+    },
+    cta: {
+      ...MEDIA_DARSHAN_CONTENT.cta,
+      title: "ईश्वर से जुड़े रहें",
+      description:
+        "अपनी आध्यात्मिक यात्रा जारी रखें। हमारी गतिविधियों को जानें, आगामी कार्यक्रमों में भाग लें और शांति, भक्ति एवं प्रज्ञा की शिक्षाओं से जुड़े रहें।",
+      primaryCtaLabel: "हमारी गतिविधियाँ देखें",
+      secondaryCtaLabel: "संपर्क करें",
+    },
+  },
+
+  contact: {
+    ...CONTACT_PAGE_CONTENT,
+    hero: {
+      ...CONTACT_PAGE_CONTENT.hero,
+      eyebrow: "संपर्क · ईश्वर फाउंडेशन",
+      title: "सीधा संपर्क एवं स्वागत",
+      subtitle:
+        "सत्संग समय-सारिणी, सेवा मंडल स्वयंसेवा, संस्थागत जानकारी या प्रकाशन अपडेट के लिए सीधे ईमेल द्वारा संपर्क करें।",
+      emailCardLabel: "आधिकारिक ईमेल",
+      locationCardLabel: "स्थान",
+      locationValue: "कोलकाता, पश्चिम बंगाल, भारत",
+      hoursCardLabel: "स्वागत समय",
+      hoursValue: "पूर्व संपर्क एवं निर्धारित कार्यक्रमों के अनुसार",
+      imageCaption: "कोलकाता आश्रम संवाद · ईश्वर फाउंडेशन",
+    },
+    concierge: {
+      ...CONTACT_PAGE_CONTENT.concierge,
+      eyebrow: "सीधा संपर्क",
+      title: "फाउंडेशन को लिखें",
+      subtitle:
+        "नीचे अपना विषय चुनें और सीधे हमारे इनबॉक्स के लिए ईमेल तैयार करें।",
+      topicPrompt: "विषय चुनें",
+      purposes: [
+        {
+          id: "satsang",
+          label: "सत्संग एवं कार्यक्रम",
+          subjectPrefix: "[सत्संग एवं कार्यक्रम]",
+          guidance:
+            "कोलकाता और आगामी शाखाओं में होने वाले आयोजनों, आध्यात्मिक प्रवचनों और समय की जानकारी के लिए।",
+          responseNote: "आयोजन सूची संबंधी मार्गदर्शन",
+        },
+        {
+          id: "seva",
+          label: "ईश्वर सेवा मंडल",
+          subjectPrefix: "[सेवा मंडल]",
+          guidance:
+            "अन्न सेवा, शिक्षा सहयोग, ग्रामीण उत्थान या युवा मार्गदर्शन में समय अथवा सहयोग देने के लिए।",
+          responseNote: "मानव कल्याण समन्वय विभाग",
+        },
+        {
+          id: "guidance",
+          label: "आध्यात्मिक जिज्ञासा",
+          subjectPrefix: "[आध्यात्मिक जिज्ञासा]",
+          guidance:
+            "अद्वैत बोध और गौड़ीय भक्ति के संगम पर आधारित ईश्वर के दर्शन से जुड़े प्रश्नों के लिए।",
+          responseNote: "व्यक्तिगत ध्यान से समीक्षित",
+        },
+        {
+          id: "publishing",
+          label: "प्रकाशन एवं मीडिया",
+          subjectPrefix: "[प्रकाशन एवं मीडिया]",
+          guidance:
+            "ईश्वर प्रज्ञा प्रकाशन, रिकॉर्डिंग और सत्यापित संस्थागत मीडिया अनुरोधों के लिए।",
+          responseNote: "संपादन एवं अभिलेख डेस्क",
+        },
+      ],
+      emailFallbackDisplay: "आधिकारिक ईमेल पता पुष्टि की प्रतीक्षा में",
+      sendEmailLabel: "ईमेल लिखें",
+      copyEmailLabel: "ईमेल कॉपी करें",
+      copiedEmailLabel: "कॉपी हुआ",
+      pendingEmailNote:
+        "सीधे इनबॉक्स प्रेषण को सक्रिय करने के लिए src/data/contactContent.ts में officialEmail जोड़ें।",
+    },
+    directory: {
+      ...CONTACT_PAGE_CONTENT.directory,
+      columns: [
+        {
+          id: "location",
+          number: "01",
+          label: "स्थान",
+          primary: "कोलकाता, पश्चिम बंगाल",
+          secondary:
+            "आधिकारिक पुष्टि के बाद सटीक आश्रम एवं कार्यालय का पता प्रकाशित किया जाएगा।",
+        },
+        {
+          id: "reception",
+          number: "02",
+          label: "समय एवं दर्शन",
+          primary: "पूर्व अनुमति से",
+          secondary:
+            "आश्रम की शांति बनाए रखने के लिए दर्शन और कार्यक्रम निर्धारित समय के अनुसार होते हैं।",
+        },
+        {
+          id: "telephone",
+          number: "03",
+          label: "टेलीफ़ोन",
+          primary: "पुष्टि की प्रतीक्षा में",
+          secondary:
+            "प्रकाशित होने पर आधिकारिक स्वागत नंबर यहाँ उपलब्ध होगा।",
+        },
+      ],
+    },
   },
 
   subpages: {

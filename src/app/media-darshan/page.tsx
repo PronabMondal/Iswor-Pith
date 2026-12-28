@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
-import { LocalizedSubpage } from "@/components/layout/LocalizedSubpage";
+import { MediaDarshanPageClient } from "@/components/media-darshan/MediaDarshanPageClient";
 
 export const metadata: Metadata = {
-  title: "Media & Darshan",
+  title: {
+    absolute: "Media & Darshan | ISWR Foundation",
+  },
+  description:
+    "Stay connected with ISWR Foundation through daily puja schedule information, live darshan updates, daily darshan, photo gallery, spiritual wisdom, and ashram photo tour.",
 };
 
 export default function MediaDarshanPage() {
-  return <LocalizedSubpage titleKey="mediaDarshanTitle" />;
+  return <MediaDarshanPageClient />;
 }

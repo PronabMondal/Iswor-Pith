@@ -1,6 +1,8 @@
 import type { AboutPageContent } from "@/data/aboutContent";
 import type { ActivitiesPageContent } from "@/data/activitiesContent";
+import type { ContactPageContent } from "@/data/contactContent";
 import type { EventsPageContent } from "@/data/eventsContent";
+import type { MediaDarshanPageContent } from "@/data/mediaDarshanContent";
 import type { NavItem } from "@/data/navigation";
 import type { HomeSectionsContent } from "@/data/siteContent";
 
@@ -37,5 +39,7 @@ export interface LocalizedBundle {
   about: AboutPageContent;
   activities: ActivitiesPageContent;
   events: EventsPageContent;
+  mediaDarshan: MediaDarshanPageContent;
+  contact: ContactPageContent;
   subpages: SubpageLabels;
 }
