@@ -1,5 +1,6 @@
 import { ABOUT_PAGE_CONTENT } from "@/data/aboutContent";
 import { ACTIVITIES_PAGE_CONTENT } from "@/data/activitiesContent";
+import { CONTACT_PAGE_CONTENT } from "@/data/contactContent";
 import { EVENTS_PAGE_CONTENT } from "@/data/eventsContent";
 import { MEDIA_DARSHAN_CONTENT } from "@/data/mediaDarshanContent";
 import type { LocalizedBundle } from "@/data/i18nTypes";
@@ -631,6 +632,100 @@ export const BN_TRANSLATIONS: LocalizedBundle = {
         "আপনার আধ্যাত্মিক যাত্রা অব্যাহত রাখুন। আমাদের কার্যক্রম সম্পর্কে জানুন, আসন্ন অনুষ্ঠানে যুক্ত হোন এবং শান্তি, ভক্তি ও প্রজ্ঞার শিক্ষার সাথে থাকুন।",
       primaryCtaLabel: "আমাদের কার্যক্রম দেখুন",
       secondaryCtaLabel: "যোগাযোগ করুন",
+    },
+  },
+
+  contact: {
+    ...CONTACT_PAGE_CONTENT,
+    hero: {
+      ...CONTACT_PAGE_CONTENT.hero,
+      eyebrow: "যোগাযোগ · ঈশ্বর ফাউন্ডেশন",
+      title: "সরাসরি যোগাযোগ ও অভ্যর্থনা",
+      subtitle:
+        "সৎসঙ্গের সময়সূচী, সেবা মণ্ডলে স্বেচ্ছাসেবা, প্রাতিষ্ঠানিক জিজ্ঞাসা বা প্রকাশনা সংক্রান্ত তথ্যের জন্য সরাসরি ইমেইল করুন।",
+      emailCardLabel: "অফিশিয়াল ইমেইল",
+      locationCardLabel: "অবস্থান",
+      locationValue: "কলকাতা, পশ্চিমবঙ্গ, ভারত",
+      hoursCardLabel: "অভ্যর্থনা",
+      hoursValue: "পূর্বানুমতি ও নির্ধারিত অনুষ্ঠান অনুযায়ী",
+      imageCaption: "কলকাতা আশ্রম অভ্যর্থনা · ঈশ্বর ফাউন্ডেশন",
+    },
+    concierge: {
+      ...CONTACT_PAGE_CONTENT.concierge,
+      eyebrow: "সরাসরি অভ্যর্থনা",
+      title: "ফাউন্ডেশনে লিখুন",
+      subtitle:
+        "নিচে আপনার বিষয় নির্বাচন করে সরাসরি আমাদের ইনবক্সে ইমেইল প্রস্তুত করুন।",
+      topicPrompt: "বিষয় নির্বাচন করুন",
+      purposes: [
+        {
+          id: "satsang",
+          label: "সৎসঙ্গ ও অনুষ্ঠান",
+          subjectPrefix: "[সৎসঙ্গ ও অনুষ্ঠান]",
+          guidance:
+            "কলকাতা ও আসন্ন শাখাসমূহে অনুষ্ঠানের সময়সূচী, আধ্যাত্মিক আলোচনা ও সমাগম সংক্রান্ত তথ্যের জন্য।",
+          responseNote: "অনুষ্ঠান সূচীর দিকনির্দেশনা",
+        },
+        {
+          id: "seva",
+          label: "ঈশ্বর সেবা মণ্ডল",
+          subjectPrefix: "[সেবা মণ্ডল]",
+          guidance:
+            "অন্নদান, শিক্ষা সহায়তা, গ্রামীণ উন্নয়ন বা যুব দিকনির্দেশনায় সময় বা সহায়তা প্রদানের জন্য।",
+          responseNote: "মানবকল্যাণ সমন্বয় বিভাগ",
+        },
+        {
+          id: "guidance",
+          label: "আধ্যাত্মিক জিজ্ঞাসা",
+          subjectPrefix: "[আধ্যাত্মিক জিজ্ঞাসা]",
+          guidance:
+            "অদ্বৈত উপলব্ধি ও গৌড়ীয় ভক্তির সমন্বয়ে গঠিত ঈশ্বরের দর্শন সম্পর্কিত চিন্তনশীল প্রশ্নের জন্য।",
+          responseNote: "আন্তরিক যত্নে পর্যালোচিত",
+        },
+        {
+          id: "publishing",
+          label: "প্রকাশনা ও মিডিয়া",
+          subjectPrefix: "[প্রকাশনা ও মিডিয়া]",
+          guidance:
+            "ঈশ্বর প্রজ্ঞা প্রকাশনার আপডেট, রেকর্ডিং ও অনুমোদিত প্রাতিষ্ঠানিক তথ্যের জন্য।",
+          responseNote: "সম্পাদনা ও সংগ্রহশালা ডেস্ক",
+        },
+      ],
+      emailFallbackDisplay: "অফিশিয়াল ইমেইল ঠিকানা নিশ্চিতকরণের অপেক্ষায়",
+      sendEmailLabel: "ইমেইল লিখুন",
+      copyEmailLabel: "ইমেইল কপি করুন",
+      copiedEmailLabel: "কপি হয়েছে",
+      pendingEmailNote:
+        "সরাসরি ইনবক্স প্রেরণ সক্রিয় করতে src/data/contactContent.ts ফাইলে officialEmail যুক্ত করুন।",
+    },
+    directory: {
+      ...CONTACT_PAGE_CONTENT.directory,
+      columns: [
+        {
+          id: "location",
+          number: "০১",
+          label: "অবস্থান",
+          primary: "কলকাতা, পশ্চিমবঙ্গ",
+          secondary:
+            "চূড়ান্ত অনুমোদনের পর সঠিক আশ্রম ও কার্যালয়ের ঠিকানা প্রকাশিত হবে।",
+        },
+        {
+          id: "reception",
+          number: "০২",
+          label: "সময়সূচী ও দর্শন",
+          primary: "পূর্বানুমতি সাপেক্ষে",
+          secondary:
+            "আশ্রমের শান্ত পরিবেশ রক্ষায় দর্শন ও অনুষ্ঠান নির্ধারিত সূচী অনুযায়ী পরিচালিত হয়।",
+        },
+        {
+          id: "telephone",
+          number: "০৩",
+          label: "টেলিফোন",
+          primary: "নিশ্চিতকরণের অপেক্ষায়",
+          secondary:
+            "প্রকাশিত হলে অফিশিয়াল অভ্যর্থনা নম্বর এখানে যুক্ত করা হবে।",
+        },
+      ],
     },
   },
 

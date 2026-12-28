@@ -1,5 +1,6 @@
 import { ABOUT_PAGE_CONTENT } from "@/data/aboutContent";
 import { ACTIVITIES_PAGE_CONTENT } from "@/data/activitiesContent";
+import { CONTACT_PAGE_CONTENT } from "@/data/contactContent";
 import { EVENTS_PAGE_CONTENT } from "@/data/eventsContent";
 import { MEDIA_DARSHAN_CONTENT } from "@/data/mediaDarshanContent";
 import type { LocalizedBundle } from "@/data/i18nTypes";
@@ -631,6 +632,100 @@ export const HI_TRANSLATIONS: LocalizedBundle = {
         "अपनी आध्यात्मिक यात्रा जारी रखें। हमारी गतिविधियों को जानें, आगामी कार्यक्रमों में भाग लें और शांति, भक्ति एवं प्रज्ञा की शिक्षाओं से जुड़े रहें।",
       primaryCtaLabel: "हमारी गतिविधियाँ देखें",
       secondaryCtaLabel: "संपर्क करें",
+    },
+  },
+
+  contact: {
+    ...CONTACT_PAGE_CONTENT,
+    hero: {
+      ...CONTACT_PAGE_CONTENT.hero,
+      eyebrow: "संपर्क · ईश्वर फाउंडेशन",
+      title: "सीधा संपर्क एवं स्वागत",
+      subtitle:
+        "सत्संग समय-सारिणी, सेवा मंडल स्वयंसेवा, संस्थागत जानकारी या प्रकाशन अपडेट के लिए सीधे ईमेल द्वारा संपर्क करें।",
+      emailCardLabel: "आधिकारिक ईमेल",
+      locationCardLabel: "स्थान",
+      locationValue: "कोलकाता, पश्चिम बंगाल, भारत",
+      hoursCardLabel: "स्वागत समय",
+      hoursValue: "पूर्व संपर्क एवं निर्धारित कार्यक्रमों के अनुसार",
+      imageCaption: "कोलकाता आश्रम संवाद · ईश्वर फाउंडेशन",
+    },
+    concierge: {
+      ...CONTACT_PAGE_CONTENT.concierge,
+      eyebrow: "सीधा संपर्क",
+      title: "फाउंडेशन को लिखें",
+      subtitle:
+        "नीचे अपना विषय चुनें और सीधे हमारे इनबॉक्स के लिए ईमेल तैयार करें।",
+      topicPrompt: "विषय चुनें",
+      purposes: [
+        {
+          id: "satsang",
+          label: "सत्संग एवं कार्यक्रम",
+          subjectPrefix: "[सत्संग एवं कार्यक्रम]",
+          guidance:
+            "कोलकाता और आगामी शाखाओं में होने वाले आयोजनों, आध्यात्मिक प्रवचनों और समय की जानकारी के लिए।",
+          responseNote: "आयोजन सूची संबंधी मार्गदर्शन",
+        },
+        {
+          id: "seva",
+          label: "ईश्वर सेवा मंडल",
+          subjectPrefix: "[सेवा मंडल]",
+          guidance:
+            "अन्न सेवा, शिक्षा सहयोग, ग्रामीण उत्थान या युवा मार्गदर्शन में समय अथवा सहयोग देने के लिए।",
+          responseNote: "मानव कल्याण समन्वय विभाग",
+        },
+        {
+          id: "guidance",
+          label: "आध्यात्मिक जिज्ञासा",
+          subjectPrefix: "[आध्यात्मिक जिज्ञासा]",
+          guidance:
+            "अद्वैत बोध और गौड़ीय भक्ति के संगम पर आधारित ईश्वर के दर्शन से जुड़े प्रश्नों के लिए।",
+          responseNote: "व्यक्तिगत ध्यान से समीक्षित",
+        },
+        {
+          id: "publishing",
+          label: "प्रकाशन एवं मीडिया",
+          subjectPrefix: "[प्रकाशन एवं मीडिया]",
+          guidance:
+            "ईश्वर प्रज्ञा प्रकाशन, रिकॉर्डिंग और सत्यापित संस्थागत मीडिया अनुरोधों के लिए।",
+          responseNote: "संपादन एवं अभिलेख डेस्क",
+        },
+      ],
+      emailFallbackDisplay: "आधिकारिक ईमेल पता पुष्टि की प्रतीक्षा में",
+      sendEmailLabel: "ईमेल लिखें",
+      copyEmailLabel: "ईमेल कॉपी करें",
+      copiedEmailLabel: "कॉपी हुआ",
+      pendingEmailNote:
+        "सीधे इनबॉक्स प्रेषण को सक्रिय करने के लिए src/data/contactContent.ts में officialEmail जोड़ें।",
+    },
+    directory: {
+      ...CONTACT_PAGE_CONTENT.directory,
+      columns: [
+        {
+          id: "location",
+          number: "01",
+          label: "स्थान",
+          primary: "कोलकाता, पश्चिम बंगाल",
+          secondary:
+            "आधिकारिक पुष्टि के बाद सटीक आश्रम एवं कार्यालय का पता प्रकाशित किया जाएगा।",
+        },
+        {
+          id: "reception",
+          number: "02",
+          label: "समय एवं दर्शन",
+          primary: "पूर्व अनुमति से",
+          secondary:
+            "आश्रम की शांति बनाए रखने के लिए दर्शन और कार्यक्रम निर्धारित समय के अनुसार होते हैं।",
+        },
+        {
+          id: "telephone",
+          number: "03",
+          label: "टेलीफ़ोन",
+          primary: "पुष्टि की प्रतीक्षा में",
+          secondary:
+            "प्रकाशित होने पर आधिकारिक स्वागत नंबर यहाँ उपलब्ध होगा।",
+        },
+      ],
     },
   },
 
