@@ -1,6 +1,3 @@
-"use client";
-
-import { useState } from "react";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -11,35 +8,6 @@ export interface DailyWisdomSectionProps {
 }
 
 export function DailyWisdomSection({ config }: DailyWisdomSectionProps) {
-  const [copiedId, setCopiedId] = useState<string | null>(null);
-
-  const handleShare = async (
-    id: string,
-    quote: string,
-    attribution?: string
-  ) => {
-    const shareUrl = `${window.location.origin}${window.location.pathname}#${config.id}`;
-    const text = attribution
-      ? `"${quote}" — ${attribution}`
-      : `"${quote}"`;
-
-    try {
-      if (navigator.share) {
-        await navigator.share({
-          title: config.title,
-          text,
-          url: shareUrl,
-        });
-        return;
-      }
-      await navigator.clipboard.writeText(`${text}\n${shareUrl}`);
-      setCopiedId(id);
-      window.setTimeout(() => setCopiedId(null), 2400);
-    } catch {
-      // Ignore cancelled share
-    }
-  };
-
   return (
     <section
       id={config.id}
@@ -105,24 +73,7 @@ export function DailyWisdomSection({ config }: DailyWisdomSectionProps) {
                   <span className="text-xs tracking-wide text-text-secondary">
                     — {config.scripturalTeaching.attribution}
                   </span>
-                ) : (
-                  <span />
-                )}
-                <button
-                  type="button"
-                  onClick={() =>
-                    handleShare(
-                      config.scripturalTeaching.id,
-                      config.scripturalTeaching.quote,
-                      config.scripturalTeaching.attribution
-                    )
-                  }
-                  className="text-xs font-medium text-text-primary underline-offset-4 hover:text-accent-hover hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-                >
-                  {copiedId === config.scripturalTeaching.id
-                    ? config.copiedLabel
-                    : config.shareLabel}
-                </button>
+                ) : null}
               </div>
             </article>
           </Reveal>
