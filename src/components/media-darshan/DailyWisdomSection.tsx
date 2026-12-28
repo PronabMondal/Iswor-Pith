@@ -78,22 +78,6 @@ export function DailyWisdomSection({ config }: DailyWisdomSectionProps) {
                   — {config.featuredThought.attribution}
                 </p>
               ) : null}
-
-              <button
-                type="button"
-                onClick={() =>
-                  handleShare(
-                    config.featuredThought.id,
-                    config.featuredThought.quote,
-                    config.featuredThought.attribution
-                  )
-                }
-                className="rounded-sm border border-border-subtle bg-surface-white px-4 py-2 text-xs font-medium tracking-wide text-text-primary transition-colors hover:border-accent hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-              >
-                {copiedId === config.featuredThought.id
-                  ? config.copiedLabel
-                  : config.shareLabel}
-              </button>
             </div>
           </div>
         </Reveal>

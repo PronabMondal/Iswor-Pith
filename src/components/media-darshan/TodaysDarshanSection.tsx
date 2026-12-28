@@ -193,11 +193,8 @@ export function TodaysDarshanSection({ config }: TodaysDarshanSectionProps) {
               </ul>
             </div>
 
-            <div className="flex flex-wrap items-center gap-3 pt-2">
-              <Button variant="primary" onClick={handleFocusDarshan}>
-                {config.ctaLabel} &rarr;
-              </Button>
-              {config.entries.length > 1 ? (
+            {config.entries.length > 1 ? (
+              <div className="flex flex-wrap items-center gap-3 pt-2">
                 <Button
                   variant="secondary"
                   onClick={() => setShowArchive((value) => !value)}
@@ -207,8 +204,8 @@ export function TodaysDarshanSection({ config }: TodaysDarshanSectionProps) {
                     ? config.hideArchiveLabel
                     : config.archiveToggleLabel}
                 </Button>
-              ) : null}
-            </div>
+              </div>
+            ) : null}
 
             {showArchive && config.entries.length > 1 ? (
               <div className="grid grid-cols-2 gap-3 pt-2 sm:grid-cols-3">

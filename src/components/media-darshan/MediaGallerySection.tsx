@@ -259,22 +259,35 @@ export function MediaGallerySection({ config }: MediaGallerySectionProps) {
                 {config.categoriesHeading}
               </p>
 
-              <div className="flex flex-wrap gap-2">
-                {config.categories
-                  .filter((category) => category.id !== "all")
-                  .map((category) => (
-                    <button
-                      key={category.id}
-                      type="button"
-                      onClick={() => {
-                        setActiveCategory(category.id);
-                        handleExploreClick();
-                      }}
-                      className="rounded-full border border-border-subtle bg-bg-secondary/70 px-3.5 py-1.5 text-xs font-medium text-text-primary transition-colors hover:border-accent hover:bg-bg-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-                    >
-                      {category.label}
-                    </button>
-                  ))}
+              <div className="relative -mx-5 sm:-mx-8 lg:mx-0">
+                <div className="overflow-x-auto scroll-smooth px-5 py-1 [scrollbar-width:none] snap-x snap-proximity sm:px-8 lg:overflow-visible lg:px-0 lg:py-0 [&::-webkit-scrollbar]:hidden">
+                  <div className="flex flex-nowrap items-center gap-2 pr-8 lg:flex-wrap lg:pr-0">
+                    {config.categories
+                      .filter((category) => category.id !== "all")
+                      .map((category) => (
+                        <button
+                          key={category.id}
+                          type="button"
+                          onClick={(event) => {
+                            setActiveCategory(category.id);
+                            event.currentTarget.scrollIntoView({
+                              behavior: "smooth",
+                              block: "nearest",
+                              inline: "center",
+                            });
+                            handleExploreClick();
+                          }}
+                          className="shrink-0 snap-start whitespace-nowrap rounded-full border border-border-subtle bg-bg-secondary/70 px-3.5 py-1.5 text-xs font-medium text-text-primary transition-colors hover:border-accent hover:bg-bg-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                        >
+                          {category.label}
+                        </button>
+                      ))}
+                  </div>
+                </div>
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-bg-primary to-transparent lg:hidden"
+                />
               </div>
             </div>
 
@@ -348,34 +361,48 @@ export function MediaGallerySection({ config }: MediaGallerySectionProps) {
           ref={gridRef}
           className="scroll-mt-24 space-y-8 border-t border-border-subtle pt-10"
         >
-          <div
-            role="tablist"
-            aria-label={config.categoriesHeading}
-            className="flex flex-wrap items-center justify-center gap-2 sm:gap-3"
-          >
-            {config.categories.map((category) => {
-              const isActive = activeCategory === category.id;
-              return (
-                <button
-                  key={category.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={isActive}
-                  onClick={() => {
-                    setActiveCategory(category.id);
-                    setActiveIndex(null);
-                  }}
-                  className={cn(
-                    "rounded-full border px-4 py-2 text-xs font-medium tracking-wide transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:text-sm",
-                    isActive
-                      ? "border-accent bg-accent text-text-primary"
-                      : "border-border-subtle bg-surface-white text-text-secondary hover:border-accent/70 hover:text-text-primary"
-                  )}
-                >
-                  {category.label}
-                </button>
-              );
-            })}
+          {/* Horizontal Scrollable Category Navigation */}
+          <div className="relative -mx-5 sm:-mx-8 lg:mx-0">
+            <div
+              role="tablist"
+              aria-label={config.categoriesHeading}
+              className="overflow-x-auto scroll-smooth px-5 py-1.5 [scrollbar-width:none] snap-x snap-proximity sm:px-8 lg:px-0 [&::-webkit-scrollbar]:hidden"
+            >
+              <div className="flex w-max min-w-full flex-nowrap items-center justify-start gap-2.5 pr-8 lg:justify-center lg:gap-3 lg:pr-0">
+                {config.categories.map((category) => {
+                  const isActive = activeCategory === category.id;
+                  return (
+                    <button
+                      key={category.id}
+                      type="button"
+                      role="tab"
+                      aria-selected={isActive}
+                      onClick={(event) => {
+                        setActiveCategory(category.id);
+                        setActiveIndex(null);
+                        event.currentTarget.scrollIntoView({
+                          behavior: "smooth",
+                          block: "nearest",
+                          inline: "center",
+                        });
+                      }}
+                      className={cn(
+                        "shrink-0 snap-start whitespace-nowrap rounded-full border px-4 py-2 text-xs font-medium tracking-wide transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:text-sm",
+                        isActive
+                          ? "border-accent bg-accent text-text-primary"
+                          : "border-border-subtle bg-surface-white text-text-secondary hover:border-accent/70 hover:text-text-primary"
+                      )}
+                    >
+                      {category.label}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-bg-primary to-transparent lg:hidden"
+            />
           </div>
 
           {filteredItems.length > 0 ? (
