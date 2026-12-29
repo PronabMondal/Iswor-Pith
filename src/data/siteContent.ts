@@ -1,3 +1,5 @@
+import youtubeVideosData from "@/data/youtubeVideos.json";
+
 export interface SiteMetadata {
   name: string;
   shortName: string;
@@ -135,6 +137,27 @@ export interface DonationCtaConfig {
   ctaHref: string;
 }
 
+export interface YouTubeVideoEntry {
+  id: string;
+  title: string;
+  publishedAt: string;
+  thumbnailUrl: string;
+  url: string;
+}
+
+export interface YouTubeVideosSectionConfig {
+  id: string;
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  channelUrl: string;
+  channelCtaLabel: string;
+  latestBadgeLabel: string;
+  watchLabel: string;
+  emptyStateMessage: string;
+  videos: readonly YouTubeVideoEntry[];
+}
+
 export interface HomeSectionsContent {
   hero: HeroContentConfig;
   intro: IntroContentConfig;
@@ -144,6 +167,7 @@ export interface HomeSectionsContent {
   events: EventsSectionConfig;
   mediaDarshan: MediaDarshanConfig;
   donation: DonationCtaConfig;
+  youtubeVideos: YouTubeVideosSectionConfig;
 }
 
 function resolveSiteUrl(): string {
@@ -356,5 +380,20 @@ export const HOME_SECTIONS: HomeSectionsContent = {
       "ISWOR is envisioned as the architecture of inner order in an age of inner noise — uniting silence, love, wisdom, and compassionate service for generations to come.",
     ctaLabel: "Donate",
     ctaHref: "/donate",
+  },
+
+  youtubeVideos: {
+    id: "youtube-videos",
+    eyebrow: "DISCOURSES & REFLECTIONS",
+    title: "Latest From ISWOR on YouTube",
+    subtitle:
+      "Recent teachings, spiritual reflections, and messages shared on our official YouTube channel — updated automatically every 12 hours.",
+    channelUrl: youtubeVideosData.channelUrl,
+    channelCtaLabel: "Visit YouTube Channel",
+    latestBadgeLabel: "01 · LATEST UPLOAD",
+    watchLabel: "Watch on YouTube",
+    emptyStateMessage:
+      "No videos have been synced yet. Recent uploads from the official ISWOR YouTube channel will appear here automatically.",
+    videos: youtubeVideosData.videos,
   },
 };

@@ -1,0 +1,38 @@
+name: Sync Latest YouTube Videos
+
+on:
+  schedule:
+    # Runs every 12 hours (00:00 and 12:00 UTC)
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-youtube:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Fetch latest 5 YouTube videos
+        run: node scripts/fetch-youtube-videos.mjs
+
+      - name: Commit and push updated video feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/youtubeVideos.json
+          if git diff --cached --quiet; then
+            echo "No new videos uploaded; skipping commit."
+          else
+            git commit -m "chore(youtube): update latest 5 videos from channel"
+            git push
+          fi

@@ -8,6 +8,7 @@ import { HeroSection } from "@/components/home/HeroSection";
 import { IntroSection } from "@/components/home/IntroSection";
 import { MediaDarshanSection } from "@/components/home/MediaDarshanSection";
 import { WorkAreasSection } from "@/components/home/WorkAreasSection";
+import { YouTubeVideosSection } from "@/components/home/YouTubeVideosSection";
 import { useLanguage } from "@/context/LanguageContext";
 import { getLocalizedBundle } from "@/data/i18n";
 
@@ -22,6 +23,7 @@ export function HomePageClient() {
     events,
     mediaDarshan,
     donation,
+    youtubeVideos,
   } = getLocalizedBundle(locale).home;
 
   return (
@@ -97,6 +99,18 @@ export function HomePageClient() {
         description={donation.description}
         ctaLabel={donation.ctaLabel}
         ctaHref={donation.ctaHref}
+      />
+      <YouTubeVideosSection
+        id={youtubeVideos.id}
+        eyebrow={youtubeVideos.eyebrow}
+        title={youtubeVideos.title}
+        subtitle={youtubeVideos.subtitle}
+        channelUrl={youtubeVideos.channelUrl}
+        channelCtaLabel={youtubeVideos.channelCtaLabel}
+        latestBadgeLabel={youtubeVideos.latestBadgeLabel}
+        watchLabel={youtubeVideos.watchLabel}
+        emptyStateMessage={youtubeVideos.emptyStateMessage}
+        videos={youtubeVideos.videos}
       />
     </>
   );
