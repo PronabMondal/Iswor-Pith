@@ -158,6 +158,18 @@ export interface YouTubeVideosSectionConfig {
   videos: readonly YouTubeVideoEntry[];
 }
 
+export interface BlogPreviewConfig {
+  id: string;
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  ctaLabel: string;
+  readArticleLabel: string;
+  minReadSuffix: string;
+  emptyMessage: string;
+  hideWhenEmpty: boolean;
+}
+
 export interface HomeSectionsContent {
   hero: HeroContentConfig;
   intro: IntroContentConfig;
@@ -166,6 +178,7 @@ export interface HomeSectionsContent {
   activities: ActivitiesFeatureConfig;
   events: EventsSectionConfig;
   mediaDarshan: MediaDarshanConfig;
+  blogPreview: BlogPreviewConfig;
   donation: DonationCtaConfig;
   youtubeVideos: YouTubeVideosSectionConfig;
 }
@@ -372,6 +385,20 @@ export const HOME_SECTIONS: HomeSectionsContent = {
     ],
   },
 
+  blogPreview: {
+    id: "reflections",
+    eyebrow: "WISDOM PUBLISHING · REFLECTIONS",
+    title: "Recent writings and reflections",
+    subtitle:
+      "Quiet essays, Satsang notes, and contemplations on inner spirituality, devotion, and daily life.",
+    ctaLabel: "View all reflections",
+    readArticleLabel: "Read article",
+    minReadSuffix: "min read",
+    emptyMessage:
+      "New reflections and essays will appear here as they are published.",
+    hideWhenEmpty: false,
+  },
+
   donation: {
     id: "donation",
     eyebrow: "A VISION BEYOND ONE GENERATION",
@@ -387,7 +414,7 @@ export const HOME_SECTIONS: HomeSectionsContent = {
     eyebrow: "DISCOURSES & REFLECTIONS",
     title: "Latest From ISWOR on YouTube",
     subtitle:
-      "Recent teachings, spiritual reflections, and messages shared on our official YouTube channel — updated automatically every 12 hours.",
+      "Recent teachings, spiritual reflections, and messages shared on our official YouTube channel — updated automatically every 24 hours.",
     channelUrl: youtubeVideosData.channelUrl,
     channelCtaLabel: "Visit YouTube Channel",
     latestBadgeLabel: "01 · LATEST UPLOAD",

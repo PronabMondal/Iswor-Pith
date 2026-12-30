@@ -31,6 +31,20 @@ export interface SubpageLabels {
   loadingText: string;
 }
 
+export interface BlogUiLabels {
+  navLabel: string;
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  allCategoriesLabel: string;
+  readArticleLabel: string;
+  backToBlogLabel: string;
+  byAuthorPrefix: string;
+  minReadSuffix: string;
+  emptyHeading: string;
+  emptyMessage: string;
+}
+
 export interface LocalizedBundle {
   chrome: ChromeLabels;
   primaryNav: readonly NavItem[];
@@ -41,5 +55,6 @@ export interface LocalizedBundle {
   events: EventsPageContent;
   mediaDarshan: MediaDarshanPageContent;
   contact: ContactPageContent;
+  blog: BlogUiLabels;
   subpages: SubpageLabels;
 }

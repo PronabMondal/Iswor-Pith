@@ -2,6 +2,7 @@
 
 import { AboutSection } from "@/components/home/AboutSection";
 import { ActivitiesSection } from "@/components/home/ActivitiesSection";
+import { BlogPreviewSection } from "@/components/home/BlogPreviewSection";
 import { DonationSection } from "@/components/home/DonationSection";
 import { EventsSection } from "@/components/home/EventsSection";
 import { HeroSection } from "@/components/home/HeroSection";
@@ -11,8 +12,13 @@ import { WorkAreasSection } from "@/components/home/WorkAreasSection";
 import { YouTubeVideosSection } from "@/components/home/YouTubeVideosSection";
 import { useLanguage } from "@/context/LanguageContext";
 import { getLocalizedBundle } from "@/data/i18n";
+import type { BlogPostSummary } from "@/lib/blog";
 
-export function HomePageClient() {
+export interface HomePageClientProps {
+  latestPosts?: readonly BlogPostSummary[];
+}
+
+export function HomePageClient({ latestPosts = [] }: HomePageClientProps) {
   const { locale } = useLanguage();
   const {
     hero,
@@ -22,6 +28,7 @@ export function HomePageClient() {
     activities,
     events,
     mediaDarshan,
+    blogPreview,
     donation,
     youtubeVideos,
   } = getLocalizedBundle(locale).home;
@@ -91,6 +98,18 @@ export function HomePageClient() {
         ctaLabel={mediaDarshan.ctaLabel}
         ctaHref={mediaDarshan.ctaHref}
         items={mediaDarshan.items}
+      />
+      <BlogPreviewSection
+        id={blogPreview.id}
+        eyebrow={blogPreview.eyebrow}
+        title={blogPreview.title}
+        subtitle={blogPreview.subtitle}
+        ctaLabel={blogPreview.ctaLabel}
+        readArticleLabel={blogPreview.readArticleLabel}
+        minReadSuffix={blogPreview.minReadSuffix}
+        emptyMessage={blogPreview.emptyMessage}
+        hideWhenEmpty={blogPreview.hideWhenEmpty}
+        posts={latestPosts}
       />
       <DonationSection
         id={donation.id}

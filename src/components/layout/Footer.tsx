@@ -17,7 +17,11 @@ export function Footer({ siteName, navItems }: FooterProps) {
   const year = new Date().getFullYear();
 
   const resolvedSiteName = siteName ?? bundle.chrome.siteName;
-  const resolvedNavItems = navItems ?? [...bundle.primaryNav, bundle.donateNav];
+  const resolvedNavItems = navItems ?? [
+    ...bundle.primaryNav,
+    { label: bundle.blog.navLabel, href: "/blog" },
+    bundle.donateNav,
+  ];
 
   return (
     <footer className="border-t border-border-subtle bg-bg-secondary/45">

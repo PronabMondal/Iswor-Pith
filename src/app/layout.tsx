@@ -8,8 +8,7 @@ import {
   Noto_Serif_Devanagari,
 } from "next/font/google";
 import type { ReactNode } from "react";
-import { Footer } from "@/components/layout/Footer";
-import { Header } from "@/components/layout/Header";
+import { SiteChrome } from "@/components/layout/SiteChrome";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { SITE_METADATA } from "@/data/siteContent";
 import "./globals.css";
@@ -79,9 +78,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
     >
       <body className="flex min-h-screen flex-col bg-bg-primary font-sans text-text-primary antialiased">
         <LanguageProvider>
-          <Header />
-          <main className="flex-1">{children}</main>
-          <Footer />
+          <SiteChrome>{children}</SiteChrome>
         </LanguageProvider>
       </body>
     </html>

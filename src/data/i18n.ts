@@ -31,6 +31,21 @@ const EN_TRANSLATIONS: LocalizedBundle = {
   events: EVENTS_PAGE_CONTENT,
   mediaDarshan: MEDIA_DARSHAN_CONTENT,
   contact: CONTACT_PAGE_CONTENT,
+  blog: {
+    navLabel: "Reflections",
+    eyebrow: "WISDOM PUBLISHING",
+    title: "Reflections & Writings",
+    subtitle:
+      "Quiet essays, Satsang notes, and spiritual reflections on inner awakening, devotion, and mindful living.",
+    allCategoriesLabel: "All",
+    readArticleLabel: "Read article",
+    backToBlogLabel: "All reflections",
+    byAuthorPrefix: "By",
+    minReadSuffix: "min read",
+    emptyHeading: "No Reflections Published Yet",
+    emptyMessage:
+      "Written reflections and articles will appear here once published.",
+  },
   subpages: {
     activitiesTitle: "Activities",
     eventsTitle: "Events",
