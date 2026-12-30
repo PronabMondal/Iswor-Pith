@@ -28,7 +28,7 @@ export function EventsDiscoveryIntro({
       <Container>
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
           {/* Left column: editorial discovery heading & actions */}
-          <div className="space-y-6 lg:col-span-7 animate-[fade-up_600ms_ease-out_both] motion-reduce:animate-none">
+          <div className="space-y-6 lg:col-span-6 animate-[fade-up_600ms_ease-out_both] motion-reduce:animate-none">
             <div className="flex items-center gap-3">
               <span
                 aria-hidden="true"
@@ -65,19 +65,26 @@ export function EventsDiscoveryIntro({
             </div>
           </div>
 
-          {/* Right column: constrained asymmetric featured-event card */}
-          <div className="lg:col-span-5 animate-[fade-in_700ms_ease-out_both] motion-reduce:animate-none">
-            <article className="group border border-border-subtle bg-surface-white p-4 transition-colors duration-200 hover:border-accent/80 sm:p-5 motion-reduce:transition-none">
+          {/* Right column: prominent featured ceremony visual */}
+          <div className="lg:col-span-6 animate-[fade-in_700ms_ease-out_both] motion-reduce:animate-none">
+            <article className="group rounded-lg border border-border-subtle bg-surface-white p-4 transition-colors duration-200 hover:border-accent/80 sm:p-5 motion-reduce:transition-none">
               <MediaFrame
                 image={spotlightImage}
                 placeholderNote={featuredEvent?.placeholderNote}
-                aspectRatio="4/3"
-                sizes="(max-width: 1023px) 100vw, 40vw"
+                aspectRatio={featuredEvent ? "4/3" : "3/2"}
+                sizes="(max-width: 1023px) 100vw, 48vw"
                 hoverZoom
+                className="rounded-md"
                 imageClassName={
                   featuredEvent ? undefined : config.fallbackSpotlight.imageClassName
                 }
               />
+
+              {!featuredEvent && config.fallbackSpotlight.caption ? (
+                <p className="mt-3 text-center text-xs tracking-wide text-text-secondary">
+                  {config.fallbackSpotlight.caption}
+                </p>
+              ) : null}
 
               <div className="space-y-3 pt-4 sm:pt-5">
                 <div className="flex flex-wrap items-center justify-between gap-2">

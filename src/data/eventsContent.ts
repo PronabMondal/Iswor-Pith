@@ -42,6 +42,7 @@ export interface FeaturedSpotlightFallback {
   title: string;
   image: MediaAsset;
   imageClassName?: string;
+  caption?: string;
   viewLabel: string;
   viewHref: string;
 }
@@ -135,12 +136,13 @@ export const EVENTS_PAGE_CONTENT: EventsPageContent = {
       categoryLabel: "Bhakti & Satsang",
       title: "Sacred Gatherings & Upcoming Observances",
       image: {
-        src: "/images/founder/acharya-debdutta.jpg",
-        alt: "Traditional havan ceremony led by Swami Iswaranand Prabhuji Maharaj at ISWR Foundation",
-        width: 1080,
-        height: 1920,
+        src: "/images/events/events.jpg",
+        alt: "Spiritual ceremony at the ashram with devotees seated in prayer before floral offerings and the Maa Kali shrine",
+        width: 2000,
+        height: 1333,
       },
-      imageClassName: "object-top",
+      imageClassName: "object-center",
+      caption: "Moments of Faith, Devotion & Togetherness",
       viewLabel: "View Event",
       viewHref: "#upcoming-events",
     },

@@ -399,6 +399,7 @@ export const HI_TRANSLATIONS: LocalizedBundle = {
         ...EVENTS_PAGE_CONTENT.intro.fallbackSpotlight,
         categoryLabel: "भक्ति एवं सत्संग",
         title: "पावन समागम एवं आगामी अनुष्ठान",
+        caption: "श्रद्धा, भक्ति और एकजुटता के क्षण",
         viewLabel: "कार्यक्रम देखें",
       },
     },

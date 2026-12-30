@@ -399,6 +399,7 @@ export const BN_TRANSLATIONS: LocalizedBundle = {
         ...EVENTS_PAGE_CONTENT.intro.fallbackSpotlight,
         categoryLabel: "ভক্তি ও সৎসঙ্গ",
         title: "পবিত্র সমাবেশ ও আসন্ন অনুষ্ঠান",
+        caption: "বিশ্বাস, ভক্তি ও একত্রতার মুহূর্ত",
         viewLabel: "অনুষ্ঠান দেখুন",
       },
     },
