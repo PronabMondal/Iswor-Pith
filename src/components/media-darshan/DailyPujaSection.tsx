@@ -25,7 +25,7 @@ export function DailyPujaSection({ config }: DailyPujaSectionProps) {
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-16">
           {/* Image — Left */}
           <Reveal className="lg:col-span-6">
-            <div className="relative aspect-[4/5] w-full overflow-hidden rounded-lg border border-border-subtle bg-bg-primary shadow-sm sm:aspect-[5/5] lg:aspect-[4/5]">
+            <div className="relative aspect-[3/2] w-full overflow-hidden rounded-lg border border-border-subtle bg-bg-primary shadow-sm">
               <Image
                 src={config.image.src}
                 alt={config.image.alt}

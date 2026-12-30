@@ -140,6 +140,9 @@ export interface TodaysDarshanSectionConfig {
   emptyTitle: string;
   emptyMessage: string;
   emptyHint: string;
+  /** Optional static authentic deity/darshan photograph shown while no dated entry exists. */
+  featuredImage?: MediaAsset;
+  featuredImageClassName?: string;
   /** REAL DATA ONLY: Add verified dated darshan photographs and messages here. */
   entries: readonly DarshanEntry[];
 }
@@ -322,12 +325,12 @@ export const MEDIA_DARSHAN_CONTENT: MediaDarshanPageContent = {
     ctaLabel: "View Schedule",
     closeScheduleLabel: "Hide Schedule Details",
     image: {
-      src: "/images/founder/acharya-debdutta.jpg",
-      alt: "Founder-Chairman Swami Iswaranand Prabhuji Maharaj in yellow traditional attire with a lotus garland performing sacred havan",
-      width: 1080,
-      height: 1920,
+      src: "/images/darshan/daily-puja-darshan.jpg",
+      alt: "Sacred lotus foot of Maa Kali adorned with gold anklet and red alta resting upon Lord Shiva with hibiscus flowers and rudraksha mala",
+      width: 1600,
+      height: 1066,
     },
-    imageClassName: "object-[50%_22%]",
+    imageClassName: "object-center",
     scheduleNoticeTitle: "Confirmed Worship Timings",
     scheduleNoticeEmpty:
       "Confirmed daily worship timings have not yet been published online. Please reach out through our Contact page for current ashram prayer hours before visiting.",
@@ -388,6 +391,13 @@ export const MEDIA_DARSHAN_CONTENT: MediaDarshanPageContent = {
     emptyMessage:
       "No dated darshan photograph or daily spiritual message has been published yet. Verified daily darshan uploads and archive entries will appear here as they are released.",
     emptyHint: "Placeholder — public/images/darshan/",
+    featuredImage: {
+      src: "/images/darshan/todays-darshan-maa-kali.jpg",
+      alt: "Sacred portrait of Maa Kali adorned with gold crown, ornaments, yellow silk saree, and red hibiscus garland",
+      width: 1333,
+      height: 2000,
+    },
+    featuredImageClassName: "object-[50%_22%]",
     entries: [],
   },
 

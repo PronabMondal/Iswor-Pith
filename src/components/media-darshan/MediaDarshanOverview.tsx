@@ -57,18 +57,14 @@ export function MediaDarshanOverview({ config }: MediaDarshanOverviewProps) {
 
           <Reveal delayMs={90} className="lg:col-span-6">
             <div className="border border-border-subtle bg-bg-secondary/50 p-2.5 sm:p-3">
-              <div className="relative aspect-[16/10] w-full overflow-hidden border border-border-subtle bg-bg-secondary">
+              <div className="relative aspect-[3/2] w-full overflow-hidden border border-border-subtle bg-bg-secondary">
                 <Image
-                  src="/images/banners/hero-banner.jpg"
-                  alt="Sacred Maa Kali deity adorned with red hibiscus garlands and gold ornaments"
+                  src="/images/darshan/radha-krishna-darshan.jpg"
+                  alt="Sri Radha and Sri Krishna adorned in floral yellow attire, pearl garlands, and crowns framed by red and yellow roses and marigold garlands"
                   fill
                   priority
                   sizes="(max-width: 1023px) 100vw, 48vw"
-                  className="object-cover object-right"
-                />
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-gradient-to-r from-bg-primary/30 via-transparent to-transparent"
+                  className="object-cover object-[70%_center]"
                 />
               </div>
             </div>

@@ -142,6 +142,19 @@ export function TodaysDarshanSection({ config }: TodaysDarshanSectionProps) {
                     ) : null}
                   </div>
                 </div>
+              ) : config.featuredImage ? (
+                <div className="relative aspect-[4/5] w-full overflow-hidden bg-bg-secondary">
+                  <Image
+                    src={config.featuredImage.src}
+                    alt={config.featuredImage.alt}
+                    fill
+                    sizes="(max-width: 1023px) 100vw, 48vw"
+                    className={cn(
+                      "object-cover",
+                      config.featuredImageClassName ?? "object-center"
+                    )}
+                  />
+                </div>
               ) : (
                 <div className="flex aspect-[4/3] w-full flex-col items-center justify-center p-6 text-center sm:aspect-[5/4] sm:p-10">
                   <div className="flex h-full w-full flex-col items-center justify-center rounded-md border border-dashed border-border-subtle bg-bg-secondary/50 px-6 py-8">
