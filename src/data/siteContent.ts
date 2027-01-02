@@ -280,6 +280,12 @@ export const HOME_SECTIONS: HomeSectionsContent = {
           "Prema Paramam — love as the supreme path, transforming ritual into a living relationship of devotion, humility, and presence.",
         href: "/about-us#our-philosophy",
         linkLabel: "Explore devotion",
+        image: {
+          src: "/images/activities/gaudiya-bhakti.jpg",
+          alt: "Devotional kirtan performers playing tabla and harmonium in front of a temple banner",
+          width: 2000,
+          height: 1333,
+        },
         placeholderNote: "Image placeholder — public/images/activities/",
       },
       {
@@ -370,6 +376,12 @@ export const HOME_SECTIONS: HomeSectionsContent = {
       {
         id: "darshan-2",
         title: "Devotion & Kirtan",
+        image: {
+          src: "/images/activities/gaudiya-bhakti.jpg",
+          alt: "Devotional kirtan performers playing tabla and harmonium in front of a temple banner",
+          width: 2000,
+          height: 1333,
+        },
         placeholderNote: "Placeholder — public/images/darshan/",
       },
       {
