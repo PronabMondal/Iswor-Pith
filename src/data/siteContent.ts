@@ -310,6 +310,12 @@ export const HOME_SECTIONS: HomeSectionsContent = {
     ],
     ctaLabel: "About ISWOR Foundation",
     ctaHref: "/about-us",
+    image: {
+      src: "/images/activities/iswor-confluence.jpg",
+      alt: "Devotees celebrating together with devotional dance and song on stage beneath the ISWOR banner",
+      width: 2000,
+      height: 1333,
+    },
     placeholderNote: "Image placeholder — About feature photograph",
   },
 
@@ -371,6 +377,12 @@ export const HOME_SECTIONS: HomeSectionsContent = {
       {
         id: "darshan-1",
         title: "Darshan & Sanctuary",
+        image: {
+          src: "/images/darshan/darshan-sanctuary.jpg",
+          alt: "Maa Kali adorned with ornate golden crown, red rose garlands, and golden ornaments before a glowing sacred yantra",
+          width: 1333,
+          height: 2000,
+        },
         placeholderNote: "Placeholder — public/images/darshan/",
       },
       {
